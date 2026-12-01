@@ -346,7 +346,7 @@ export default function CareersPage() {
                         <input
                           id="careers-linkedin" name="linkedin" type="text" value={form.linkedin} onChange={handleLinkedin}
                           placeholder="yourname"
-                          className="min-w-0 flex-1 bg-white px-3 py-3 text-[0.9375rem] text-ink placeholder:text-ink-muted/80"
+                          className="min-w-0 flex-1 bg-white px-3 py-3 text-base md:text-[0.9375rem] text-ink placeholder:text-ink-muted/80"
                         />
                       </div>
                     </Field>
