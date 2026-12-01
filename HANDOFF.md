@@ -235,6 +235,14 @@ Resend DNS records live in Vercel DNS (added 2026-10-04): TXT `resend._domainkey
 (priority 10), and TXT `send` (SPF). They sit on subdomains, so the Microsoft 365 root MX and SPF
 records are untouched. Do not merge Resend into the root SPF record.
 
+DMARC (added 2026-11-30, approved by Andres): TXT `_dmarc` in Vercel DNS with the value
+`v=DMARC1; p=none; rua=mailto:dmarc@xlsigma.com`. Before it, Gmail labeled xlsigma.com mail DMARC
+"FAIL" because no record existed, even though SPF and DKIM passed (Resend: selector `resend`, SPF on
+`send`; Microsoft 365: selector1 and selector2). `p=none` is monitoring only and does not change
+delivery. Aggregate reports go to dmarc@xlsigma.com, an alias on Andres's mailbox. Plan: after 2 to 4
+weeks of clean reports (Resend and Microsoft 365 both aligned, no unknown senders), move the policy to
+`p=quarantine`. That is a separate DNS change and needs Andres's approval.
+
 JOIN_US_NOTIFY_EMAIL has not been changed (checked 2026-10-04); its value is hidden in Vercel and an
 earlier note says andresslack@xlsigma.com. A Careers test submission on 2026-10-04 was delivered to
 andresslack@xlsigma.com under that setting.
