@@ -308,6 +308,28 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Open items:**
 - Resolved 2026-11-30: Gmail showed DMARC as FAIL on the confirmation because xlsigma.com had no DMARC record. The `_dmarc` TXT record (`v=DMARC1; p=none; rua=mailto:dmarc@xlsigma.com`) was added in Vercel DNS on 2026-11-30, and a test from Microsoft 365 to Gmail verified DMARC PASS
 
+### Session 15 - 2026-11-30 (Lean Six Sigma visibility, Wave 0 + Wave 1)
+**Goal:** Show Lean Six Sigma as a differentiator without implying xlSigma only does process-first work, using copy Andres approved verbatim (PM review in Claude Chat, 2026-11-24 and 2026-11-30). Background is in the OB1 "xlsigma.com Lean Six Sigma visibility" handoff and decision records.
+
+**What was done:**
+- Branch `feature/lss-visibility-wave-0-1`, PR to `main` (not merged)
+- Home: two new sections after What We Do. "What the Research Says" (paper) has McKinsey, Bain, Deloitte, and IBM quote cards in a 2x2 grid with the Feldman card full width beneath, an endorsement disclaimer, and publication links that open in a new tab. "Our Approach" (navy) has the two-path copy, a branching diagram (Assessment, then Automate now or Redesign first, then Measured results; vertical stack below `md`), and buttons to `/contact?topic=ai-assessment` and `/capabilities#ai-assessment`. New pieces: `app/components/ui/QuoteCard.tsx` and `app/components/TwoPathDiagram.tsx`
+- Capabilities: new "AI Opportunity & Value Assessment" section (id `ai-assessment`, `scroll-mt-20`) between What Sets xlSigma Apart and the closing CTA
+- /semantic-to-action: engagement card 01 renamed from "Semantic-to-Action™ Opportunity Assessment" to "AI Opportunity & Value Assessment", so the site has one public name for the entry assessment
+- Commercial (Wave 0): "reengineer processes" became "redesign processes" in the meta description and the hero intro
+- Contact: new topic `ai-assessment` (prefill "We'd like to discuss an AI Opportunity & Value Assessment.", subject prefix "AI Assessment | "). The route now uses a small known-topic map (`TOPIC_SUBJECT_TAGS`); unknown values are still ignored and never echoed
+- CONTENT-INVENTORY.md and HANDOFF.md (new topic table in the Contact Form section) updated in the same PR
+
+**Decisions made:**
+- IBM appears only as a quoted source; no logos of quoted firms
+- The diagram's text alternative is a screen-reader-only figcaption; its arrows and branch lines are hidden from assistive technology
+- Each quote link carries screen-reader-only "(opens in a new tab)" text
+- The handoff asked for this entry as "Session 13"; Sessions 13 and 14 already existed, so it is Session 15
+
+**Open items:**
+- Wave 2 (LOGCAP and the before/after workflow example) is a separate PR, framed as our leaders' prior experience, not xlSigma LLC track record
+- `app/api/contact/route.ts` places form fields in the email HTML without escaping (the Careers route escapes them since Session 13); out of scope here
+
 ---
 
 ## Pending / Future Work

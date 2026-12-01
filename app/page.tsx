@@ -10,6 +10,8 @@ import Button from './components/ui/Button';
 import { pageMetadata } from './lib/site';
 import PullQuote from './components/ui/PullQuote';
 import { CapabilityList, CapabilityRow } from './components/ui/CapabilityRow';
+import QuoteCard from './components/ui/QuoteCard';
+import TwoPathDiagram from './components/TwoPathDiagram';
 
 export const metadata: Metadata = pageMetadata({
   title: 'xlSigma | AI-Enabled Operations, Automation & Enterprise Transformation',
@@ -78,7 +80,46 @@ const SERVICE_LINES = [
   'Advanced Analytics',
 ];
 
-const CREDENTIAL_TAGS = ['SDVOSB', 'FL OSD Veteran CBE (pending)'];
+// Quoted sources. Attribution renders as "Source | Publication (Year)"; the publication links out.
+const RESEARCH_QUOTES = [
+  {
+    quote:       "Agents don't fix workflow flaws; they accentuate them.",
+    source:      'McKinsey & Company',
+    publication: 'Stacking the odds: A blueprint for successfully scaling agentic AI',
+    year:        '2026',
+    href:        'https://www.mckinsey.com/capabilities/operations/our-insights/stacking-the-odds-a-blueprint-for-successfully-scaling-agentic-ai',
+  },
+  {
+    quote:       'The single most costly mistake in AI deployment is automating a broken process.',
+    source:      'Bain & Company',
+    publication: "Your AI Budget Is Growing. Your Returns Aren't. Here's Why.",
+    year:        '2026',
+    href:        'https://www.bain.com/insights/your-ai-budget-is-growing-your-returns-arent-heres-why/',
+  },
+  {
+    quote:       "Leading enterprises don't simply layer agents onto existing workflows. Instead, they redesign processes to leverage the unique strengths of agents.",
+    source:      'Deloitte',
+    publication: 'Tech Trends 2026',
+    href:        'https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html',
+  },
+  {
+    quote:       "When we set out to reinvent how we worked, we didn't layer AI on top of existing systems.",
+    source:      'IBM',
+    publication: 'IBM Transformation case study',
+    year:        '2026',
+    href:        'https://www.ibm.com/case-studies/ibm-transformation',
+  },
+];
+
+const PRACTITIONER_QUOTE = {
+  quote:       'Every workaround is a symptom of a process design that does not match operational requirements.',
+  source:      'Ken Feldman, Ph.D., Lean Six Sigma Master Black Belt',
+  publication: 'Smarter Systems, Same Old Problems',
+  year:        '2026',
+  href:        'https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2',
+};
+
+const CREDENTIAL_TAGS =['SDVOSB', 'FL OSD Veteran CBE (pending)'];
 
 export default function HomePage() {
   return (
@@ -199,6 +240,75 @@ export default function HomePage() {
           <div className="mt-10">
             <Button href="/capabilities" variant="secondary">
               View All Capabilities <ArrowRight size={16} aria-hidden="true" />
+            </Button>
+          </div>
+        </ContentContainer>
+      </Section>
+
+      {/* What the Research Says */}
+      <Section variant="paper" aria-labelledby="research-says">
+        <ContentContainer>
+          <div className="mb-12 max-w-3xl lg:mb-16">
+            <Eyebrow className="mb-5">What the Research Says</Eyebrow>
+            <Rule variant="gold" className="mb-6" />
+            <Headline id="research-says" level={2} size="xl" className="mb-6">
+              AI amplifies the process it is given
+            </Headline>
+            <p className="text-lead text-(--fg-muted)">
+              Leading research firms and practitioners keep reaching the same conclusion.
+            </p>
+          </div>
+
+          <ul className="grid list-none gap-6 p-0 md:grid-cols-2">
+            {RESEARCH_QUOTES.map((q) => (
+              <li key={q.source}>
+                <QuoteCard {...q} />
+              </li>
+            ))}
+            <li className="md:col-span-2">
+              <QuoteCard {...PRACTITIONER_QUOTE} />
+            </li>
+          </ul>
+
+          <p className="mt-8 text-sm text-(--fg-muted)">
+            Quoted from the linked publications. Inclusion does not imply endorsement of xlSigma.
+          </p>
+        </ContentContainer>
+      </Section>
+
+      {/* Our Approach: two paths */}
+      <Section variant="navy" aria-labelledby="two-paths" className="border-b border-rule-navy">
+        <ContentContainer>
+          <div className="mb-14 grid gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-5">
+              <Eyebrow className="mb-5">Our Approach</Eyebrow>
+              <Rule variant="gold" className="mb-6" />
+              <Headline id="two-paths" level={2} size="xl">
+                Automate what&apos;s ready. Redesign what isn&apos;t.
+              </Headline>
+            </div>
+            <div className="space-y-5 text-lead text-(--fg-muted) lg:col-span-7">
+              <p>
+                We don&apos;t require process redesign before implementing AI. We bring the expertise to recognize when it matters.
+              </p>
+              <p>
+                Some workflows are ready for AI today. Others would only run a broken process faster. Our Lean Six Sigma discipline tells the difference, so you get quick wins where they are sound and redesign where it pays.
+              </p>
+            </div>
+          </div>
+
+          <TwoPathDiagram />
+
+          <p className="mt-12 text-center text-lead text-(--fg)">
+            Start with one workflow, a team, a domain, or the whole enterprise.
+          </p>
+
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Button href="/contact?topic=ai-assessment" variant="primary">
+              Start with an AI Opportunity &amp; Value Assessment <ArrowRight size={16} aria-hidden="true" />
+            </Button>
+            <Button href="/capabilities#ai-assessment" variant="secondary">
+              What the assessment covers
             </Button>
           </div>
         </ContentContainer>
