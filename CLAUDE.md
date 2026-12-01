@@ -306,10 +306,11 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - The internal notice already goes to talent@xlsigma.com, so the Pending item to point JOIN_US_NOTIFY_EMAIL at talent@ is resolved and was removed
 
 **Open items:**
-- Gmail shows DMARC as FAIL on the confirmation because xlsigma.com has no DMARC record. Adding one is a DNS change pending Andres's decision
+- Resolved 2026-11-30: Gmail showed DMARC as FAIL on the confirmation because xlsigma.com had no DMARC record. The `_dmarc` TXT record (`v=DMARC1; p=none; rua=mailto:dmarc@xlsigma.com`) was added in Vercel DNS on 2026-11-30, and a test from Microsoft 365 to Gmail verified DMARC PASS
 
 ---
 
 ## Pending / Future Work
 
+- [ ] Review the DMARC aggregate reports sent to dmarc@xlsigma.com and decide on moving `_dmarc` to `p=quarantine` in 2 to 4 weeks (between 2026-12-14 and 2026-12-28); a DNS change that needs Andres's approval. See HANDOFF.md
 - [ ] Add more sessions to this log as work continues
