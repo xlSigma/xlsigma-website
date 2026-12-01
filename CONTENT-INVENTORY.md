@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:").
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix).
 
 ---
 
@@ -113,6 +113,36 @@ AI agents, RPA, and intelligent automation that orchestrate work, reduce repetit
 ### Data Analytics & KPI Dashboards
 Power BI, Tableau, and custom frameworks that turn data into decisions.
 View All Capabilities {{→ /capabilities}}
+What the Research Says
+## AI amplifies the process it is given
+Leading research firms and practitioners keep reaching the same conclusion.
+- “Agents don't fix workflow flaws; they accentuate them.”
+  McKinsey & Company | Stacking the odds: A blueprint for successfully scaling agentic AI{{→ https://www.mckinsey.com/capabilities/operations/our-insights/stacking-the-odds-a-blueprint-for-successfully-scaling-agentic-ai}} (2026)
+- “The single most costly mistake in AI deployment is automating a broken process.”
+  Bain & Company | Your AI Budget Is Growing. Your Returns Aren't. Here's Why.{{→ https://www.bain.com/insights/your-ai-budget-is-growing-your-returns-arent-heres-why/}} (2026)
+- “Leading enterprises don't simply layer agents onto existing workflows. Instead, they redesign processes to leverage the unique strengths of agents.”
+  Deloitte | Tech Trends 2026{{→ https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html}}
+- “When we set out to reinvent how we worked, we didn't layer AI on top of existing systems.”
+  IBM | IBM Transformation case study{{→ https://www.ibm.com/case-studies/ibm-transformation}} (2026)
+- “Every workaround is a symptom of a process design that does not match operational requirements.” (full-width card beneath the 2x2 grid)
+  Ken Feldman, Ph.D., Lean Six Sigma Master Black Belt | Smarter Systems, Same Old Problems{{→ https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2}} (2026)
+[each publication link opens in a new tab and carries screen-reader-only text: (opens in a new tab)]
+Quoted from the linked publications. Inclusion does not imply endorsement of xlSigma.
+Our Approach
+## Automate what's ready. Redesign what isn't.
+We don't require process redesign before implementing AI. We bring the expertise to recognize when it matters.
+Some workflows are ready for AI today. Others would only run a broken process faster. Our Lean Six Sigma discipline tells the difference, so you get quick wins where they are sound and redesign where it pays.
+[diagram text alternative, screen readers only: An AI Opportunity & Value Assessment leads to one of two paths, Automate now or Redesign first. Both lead to measured results.]
+AI Opportunity & Value Assessment
+Which workflows are ready, and what is each worth?
+- Automate now
+  The process is sound. Apply AI or automation to the work as it runs today.
+- Redesign first
+  The process is the problem. Fix the flow, then apply AI where it adds value.
+Measured results
+Track the outcome and scale what works.
+Start with one workflow, a team, a domain, or the whole enterprise.
+Start with an AI Opportunity & Value Assessment {{→ /contact?topic=ai-assessment}}What the assessment covers{{→ /capabilities#ai-assessment}}
 Our Transformation Architecture
 ## From Enterprise Meaning to Intelligent Action
 AI can access enterprise information without truly understanding how the business works. xlSigma's Semantic-to-Action™ Architecture connects enterprise systems and knowledge to a shared Semantic Foundation, then adds the processes, policies, roles, decision authority, and controls AI needs to operate effectively.
@@ -234,6 +264,16 @@ These are not marketing claims. They are structural advantages built into how xl
 - Full-stack delivery: strategy, design, build, implement, and train
 - AI transformation grounded in operational excellence
 - Our lean overhead lets us concentrate on top talent and results.
+Where to Start
+## AI Opportunity & Value Assessment
+### Who it's for
+Commercial and government leaders who want AI to improve how work gets done, whether in one workflow, one team, or a whole domain, and who want to know where to start before committing to a build. It is an optional starting point. If your requirement and business case are already defined, we can begin implementation directly.
+### What it examines
+Using Lean Six Sigma discipline, we look at how the work actually flows today and where time, cost, and quality are lost. We sort which activities are best served by AI, by conventional automation, by process redesign, or by human judgment. We also look at what your existing technology can already do.
+### What you receive
+A prioritized set of opportunities. Each one has an estimated operational value, an AI suitability view, and a recommended path: automate now, or redesign first. For each, you also get the minimum technology it needs and the key risks and governance considerations. A sequenced roadmap ties them together.
+Discuss an Assessment {{→ /contact?topic=ai-assessment}}
+[section anchor: /capabilities#ai-assessment]
 ## See How These Apply to Your Situation
 Every engagement starts with understanding your specific challenge. Let us show you what senior-level delivery looks like in practice.
 Contact Us {{→ /contact}}Government Contracting{{→ /government-contracting}}
@@ -585,7 +625,7 @@ We begin with the business and determine what technology is required.
 How Clients Can Engage
 ## Start where the business case justifies starting
 - 01
-### Semantic-to-Action™ Opportunity Assessment
+### AI Opportunity & Value Assessment
 Identify high-value processes and decisions where AI-enabled transformation could materially improve performance.
 Potential outputs
 - Prioritized opportunities
@@ -707,11 +747,11 @@ Discuss your private AI requirements {{→ /contact?topic=private-ai}}
 ## Commercial (`/commercial`)
 
 Meta title: Operational Excellence for Commercial Enterprises | xlSigma
-Meta description: xlSigma partners with private-sector organizations to reengineer processes, deploy AI and intelligent automation, and build enterprise knowledge foundations.
+Meta description: xlSigma partners with private-sector organizations to redesign processes, deploy AI and intelligent automation, and build enterprise knowledge foundations.
 
 [image alt: xlSigma medallion]
 # Operational Excellence for Commercial Enterprises
-xlSigma partners with private-sector organizations to reengineer processes, deploy AI and intelligent automation, and build the enterprise knowledge foundations that make transformation stick.
+xlSigma partners with private-sector organizations to redesign processes, deploy AI and intelligent automation, and build the enterprise knowledge foundations that make transformation stick.
 Why Commercial Clients Choose xlSigma
 ## Practitioner-Led Transformation
 We bring the same senior-level rigor used across Fortune 500 engagements to organizations of any size, pairing Lean Six Sigma discipline with modern AI and automation capability.
@@ -923,8 +963,9 @@ Phone (optional)
 Message *
 [placeholder: Describe your challenge or what you are looking for...]
 [prefill when the URL has ?topic=private-ai (added 2026-11-04), editable: I'd like to discuss our private AI requirements.]
+[prefill when the URL has ?topic=ai-assessment (added 2026-11-30), editable: We'd like to discuss an AI Opportunity & Value Assessment.]
 Send Message
-Notification email subject (not visible on the site): "New Contact Form Submission | {name}", prefixed with "Private AI | " when the topic is private-ai. Other topic values are ignored.
+Notification email subject (not visible on the site): "New Contact Form Submission | {name}", prefixed with "Private AI | " when the topic is private-ai and with "AI Assessment | " when the topic is ai-assessment. Other topic values are ignored.
 ## Contact Information
 - Call or text:
 - (813) 539-8229
