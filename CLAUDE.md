@@ -301,7 +301,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - CC merged PR #54 as `6eb6dcb` under a one-time exception to Working Rule 3 that Andres authorized in chat, pinned to the reviewed head `7e7e410` with `--match-head-commit`. Production deployed and /careers returned 200
 - PR #52 was rebased onto `6eb6dcb` (new head `6b4c674`; the only conflict was the order of the Session 12 and 13 entries in CLAUDE.md). Andres merged it as `449a8be`
 - PR A, "Docs: merge approval rule (Working Rule 3)", was opened as PR #55 (Working Rule 3, workflow steps 3 and 10, and the HANDOFF.md status and deploy steps). Andres merged it as `39410fb`
-- The LinkedIn field on /careers now uses `text-base md:text-[0.9375rem]` like the other Careers inputs, so it is 16px below `md`, restoring the Session 3 / PR #5 rule (it was 15px on phones)
+- The LinkedIn field on /careers now uses `text-base md:text-[0.9375rem]` like the other Careers inputs, so it is 16px below `md`, restoring the Session 3 / PR #5 rule (it was 15px on phones). The larger text widened the input's intrinsic size and pushed the apply form 5px past a 390px screen; `w-0` on the input (it already had `min-w-0`, which did not help) lets `flex-1` size it from zero, so the form fits again
 - The 2026-11-25 Careers production test passed end to end: the internal notice arrived with a working resume link, the applicant confirmation landed in Gmail Primary with Reply-To talent@xlsigma.com, and a reply from the test inbox was delivered through the talent@ list
 - The internal notice already goes to talent@xlsigma.com, so the Pending item to point JOIN_US_NOTIFY_EMAIL at talent@ is resolved and was removed
 
