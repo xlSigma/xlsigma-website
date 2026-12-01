@@ -214,7 +214,7 @@ const TECHNOLOGIES = [
 
 const ENGAGEMENTS = [
   {
-    title: 'Semantic-to-Action™ Opportunity Assessment',
+    title: 'AI Opportunity & Value Assessment',
     desc: 'Identify high-value processes and decisions where AI-enabled transformation could materially improve performance.',
     outputs: [
       'Prioritized opportunities', 'Current-state assessment', 'AI and automation suitability',
