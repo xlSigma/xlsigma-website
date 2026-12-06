@@ -1,6 +1,12 @@
 import { Resend } from 'resend';
 import type { NextRequest } from 'next/server';
 
+// Known ?topic= values (see TOPICS in app/contact/page.tsx) and the prefix each adds to the email subject.
+const TOPIC_SUBJECT_TAGS: Record<string, string> = {
+  'private-ai':    'Private AI | ',
+  'ai-assessment': 'AI Assessment | ',
+};
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
@@ -11,7 +17,8 @@ export async function POST(request: NextRequest) {
     const phone   = (body.phone   as string | undefined)?.trim() ?? '';
     const message = (body.message as string | undefined)?.trim() ?? '';
     // Only known topics tag the subject. Any other value is ignored and never echoed.
-    const topicTag = body.topic === 'private-ai' ? 'Private AI | ' : '';
+    const topic    = typeof body.topic === 'string' ? body.topic : '';
+    const topicTag = Object.hasOwn(TOPIC_SUBJECT_TAGS, topic) ? TOPIC_SUBJECT_TAGS[topic] : '';
 
     if (!name || !email || !message) {
       return Response.json({ error: 'Name, email, and message are required.' }, { status: 400 });

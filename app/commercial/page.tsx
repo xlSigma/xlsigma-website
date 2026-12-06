@@ -13,7 +13,7 @@ import { pageMetadata } from '../lib/site';
 export const metadata: Metadata = pageMetadata({
   title: 'Operational Excellence for Commercial Enterprises | xlSigma',
   description:
-    'xlSigma partners with private-sector organizations to reengineer processes, deploy AI and intelligent automation, and build enterprise knowledge foundations.',
+    'xlSigma partners with private-sector organizations to redesign processes, deploy AI and intelligent automation, and build enterprise knowledge foundations.',
   path: '/commercial',
 });
 
@@ -41,7 +41,7 @@ export default function CommercialPage() {
           <span className="mt-2 block text-gold">Commercial Enterprises</span>
         </Headline>
         <p className="mx-auto mt-8 max-w-2xl text-lead text-(--fg-muted)">
-          xlSigma partners with private-sector organizations to reengineer processes,
+          xlSigma partners with private-sector organizations to redesign processes,
           deploy AI and intelligent automation, and build the enterprise knowledge
           foundations that make transformation stick.
         </p>

@@ -184,6 +184,19 @@ Form fields:
 Submissions trigger an HTML email via Resend to CONTACT_NOTIFY_EMAIL. The server route requires
 name, email, and message. The page also marks company required.
 
+Topic links (`/contact?topic=...`). Two keys are known. Each prefills the message (editable) and tags
+the notification subject:
+
+| Topic           | Linked from                                                         | Prefill                                                      | Subject prefix     |
+|-----------------|---------------------------------------------------------------------|--------------------------------------------------------------|--------------------|
+| `private-ai`    | /private-ai CTAs (added 2026-11-04)                                 | I'd like to discuss our private AI requirements.             | `Private AI \| `   |
+| `ai-assessment` | Home two-path section, Capabilities #ai-assessment (added 2026-11-30) | We'd like to discuss an AI Opportunity & Value Assessment. | `AI Assessment \| ` |
+
+The prefills live in `TOPICS` in app/contact/page.tsx and the prefixes in `TOPIC_SUBJECT_TAGS` in
+app/api/contact/route.ts; add a new topic to both. Unknown values are ignored on the page and in the
+route and never echoed. The form reads the parameter inside a Suspense boundary whose fallback is the
+form without a prefill, so /contact still prerenders and is unchanged without the parameter.
+
 ---
 
 ## Careers / Join Us Form

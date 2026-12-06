@@ -14,7 +14,8 @@ type FormState = 'idle' | 'sending' | 'success' | 'error';
 
 // Known ?topic= values and the message each one prefills. Unknown values are ignored.
 const TOPICS = {
-  'private-ai': "I'd like to discuss our private AI requirements.",
+  'private-ai':    "I'd like to discuss our private AI requirements.",
+  'ai-assessment': "We'd like to discuss an AI Opportunity & Value Assessment.",
 } as const;
 type Topic = keyof typeof TOPICS;
 

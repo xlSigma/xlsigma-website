@@ -91,7 +91,22 @@ const DIFFERENTIATORS = [
   'Our lean overhead lets us concentrate on top talent and results.',
 ];
 
-const SPOKE_STROKE = '#C9A24B';
+const ASSESSMENT = [
+  {
+    heading: "Who it's for",
+    body:    "Commercial and government leaders who want AI to improve how work gets done, whether in one workflow, one team, or a whole domain, and who want to know where to start before committing to a build. It is an optional starting point. If your requirement and business case are already defined, we can begin implementation directly.",
+  },
+  {
+    heading: 'What it examines',
+    body:    'Using Lean Six Sigma discipline, we look at how the work actually flows today and where time, cost, and quality are lost. We sort which activities are best served by AI, by conventional automation, by process redesign, or by human judgment. We also look at what your existing technology can already do.',
+  },
+  {
+    heading: 'What you receive',
+    body:    'A prioritized set of opportunities. Each one has an estimated operational value, an AI suitability view, and a recommended path: automate now, or redesign first. For each, you also get the minimum technology it needs and the key risks and governance considerations. A sequenced roadmap ties them together.',
+  },
+];
+
+const SPOKE_STROKE ='#C9A24B';
 const NAVY = '#0B1F3A';
 const GOLD = '#C9A24B';
 
@@ -357,6 +372,36 @@ export default function CapabilitiesPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </ContentContainer>
+      </Section>
+
+      {/* AI Opportunity & Value Assessment (anchor target for /capabilities#ai-assessment) */}
+      <Section variant="white" id="ai-assessment" className="scroll-mt-20" aria-labelledby="ai-assessment-heading">
+        <ContentContainer>
+          <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-5">
+              <Eyebrow className="mb-5">Where to Start</Eyebrow>
+              <Rule variant="gold" className="mb-6" />
+              <Headline id="ai-assessment-heading" level={2} size="xl">
+                AI Opportunity &amp; Value Assessment
+              </Headline>
+            </div>
+            <div className="lg:col-span-7">
+              <div className="border-b border-(--rule)">
+                {ASSESSMENT.map(({ heading, body }) => (
+                  <div key={heading} className="border-t border-(--rule) py-6 md:py-8">
+                    <Headline level={3} size="md" className="mb-3">{heading}</Headline>
+                    <p className="text-base leading-relaxed text-(--fg-muted)">{body}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-10">
+                <Button href="/contact?topic=ai-assessment" variant="primary">
+                  Discuss an Assessment <ArrowRight size={16} aria-hidden="true" />
+                </Button>
+              </div>
+            </div>
           </div>
         </ContentContainer>
       </Section>
