@@ -328,7 +328,24 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 
 **Open items:**
 - Wave 2 (LOGCAP and the before/after workflow example) is a separate PR, framed as our leaders' prior experience, not xlSigma LLC track record
-- `app/api/contact/route.ts` places form fields in the email HTML without escaping (the Careers route escapes them since Session 13); out of scope here
+- Resolved in Session 16 by PR #60 (`fix/contact-email-escaping`): `app/api/contact/route.ts` placed form fields in the email HTML without escaping
+
+### Session 16 - 2026-12-06 (PR #58 merge, two-path mobile cue, contact email escaping)
+**Goal:** Merge PR #58 after Andres's 2026-12-06 review, then open the two follow-ups that came out of it.
+
+**What was done:**
+- PR #58 squash-merged as `7eeb413` at the reviewed head `420ebbc` (`--match-head-commit`), with Andres's approval in chat; branch deleted. The production deploy succeeded, and www.xlsigma.com serves "What the Research Says", the two-path section, and the Capabilities `#ai-assessment` anchor
+- PR #59 (`fix/two-path-mobile-cue`): below `md`, a decorative gold rail in `TwoPathDiagram` splits from the assessment node, runs along the left of "Automate now" and "Redesign first" with a tick into each, and rejoins toward Measured results, so the two cards read as parallel options instead of sequential steps. Lines only, `aria-hidden`; the sr-only text alternative is unchanged; md and up is unchanged (same branch-line and card geometry). No copy changes
+- PR #60 (`fix/contact-email-escaping`): `escapeHtml` moved from the Careers route to `app/lib/escapeHtml.ts` and used by both routes (Careers behavior unchanged). The Contact notification now escapes name, company, email (text and mailto href), phone, and message. The subject's name has CR, LF, and other control characters collapsed to spaces. `TOPIC_SUBJECT_TAGS` behavior is unchanged
+- HANDOFF.md Contact Form section notes the escaping. CONTENT-INVENTORY.md is unchanged (no copy changes)
+
+**Decisions made:**
+- This entry lives in PR #60 only, so the two follow-up PRs do not conflict in CLAUDE.md
+- The PR #59 before and after screenshots are hosted on a separate `pr-assets` branch (images only, never merged), so they stay out of `main`
+
+**Open items:**
+- PR #59 and PR #60 await Andres's review and merge approval
+- The Careers internal notice subject also contains the applicant name; it was left as is (no behavior change to Careers in PR #60)
 
 ---
 

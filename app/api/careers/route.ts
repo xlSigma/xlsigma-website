@@ -1,6 +1,7 @@
 import { put, issueSignedToken, presignUrl } from '@vercel/blob';
 import { Resend } from 'resend';
 import type { NextRequest } from 'next/server';
+import { escapeHtml } from '../../lib/escapeHtml';
 
 const ALLOWED_MIME = [
   'application/pdf',
@@ -15,16 +16,6 @@ const LINK_EXPIRY_MS = 7 * 24 * 60 * 60 * 1000;
 // so replies from applicants reach the team.
 const CONFIRM_FROM     = process.env.CAREERS_CONFIRM_FROM ?? 'xlSigma Talent Community <talent@xlsigma.com>';
 const CONFIRM_REPLY_TO = 'talent@xlsigma.com';
-
-// Escape user input before placing it in email HTML
-function escapeHtml(value: string): string {
-  return value
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
 
 // Single plain address only; blocks lists or header-like input in the "to" field
 const SIMPLE_EMAIL = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/;

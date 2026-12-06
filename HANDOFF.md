@@ -182,7 +182,10 @@ Form fields:
 - Message (required)
 
 Submissions trigger an HTML email via Resend to CONTACT_NOTIFY_EMAIL. The server route requires
-name, email, and message. The page also marks company required.
+name, email, and message. The page also marks company required. Every user-supplied field placed in
+the email HTML goes through `escapeHtml` (app/lib/escapeHtml.ts, shared with the Careers route), so
+markup arrives as literal text. The name in the subject line has CR, LF, and other control characters
+collapsed to spaces, so it cannot add header lines.
 
 Topic links (`/contact?topic=...`). Two keys are known. Each prefills the message (editable) and tags
 the notification subject:

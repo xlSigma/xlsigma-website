@@ -1,11 +1,17 @@
 import { Resend } from 'resend';
 import type { NextRequest } from 'next/server';
+import { escapeHtml } from '../../lib/escapeHtml';
 
 // Known ?topic= values (see TOPICS in app/contact/page.tsx) and the prefix each adds to the email subject.
 const TOPIC_SUBJECT_TAGS: Record<string, string> = {
   'private-ai':    'Private AI | ',
   'ai-assessment': 'AI Assessment | ',
 };
+
+// Collapse CR, LF, and other control characters to spaces so user input cannot add header lines.
+function singleLine(value: string): string {
+  return value.replace(/[\u0000-\u001f\u007f]+/g, ' ').trim();
+}
 
 export async function POST(request: NextRequest) {
   try {
@@ -33,7 +39,7 @@ export async function POST(request: NextRequest) {
     const result = await resend.emails.send({
       from,
       to,
-      subject: `${topicTag}New Contact Form Submission | ${name}`,
+      subject: `${topicTag}New Contact Form Submission | ${singleLine(name)}`,
       html: `
         <h2 style="font-family:sans-serif;color:#1B3F7A;margin-bottom:16px">
           New Contact Form Submission
@@ -41,23 +47,23 @@ export async function POST(request: NextRequest) {
         <table style="border-collapse:collapse;font-family:sans-serif;font-size:14px">
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;white-space:nowrap;vertical-align:top">Name</td>
-            <td style="padding:6px 0">${name}</td>
+            <td style="padding:6px 0">${escapeHtml(name)}</td>
           </tr>
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Company</td>
-            <td style="padding:6px 0">${company || '-'}</td>
+            <td style="padding:6px 0">${escapeHtml(company) || '-'}</td>
           </tr>
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Email</td>
-            <td style="padding:6px 0"><a href="mailto:${email}">${email}</a></td>
+            <td style="padding:6px 0"><a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></td>
           </tr>
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Phone</td>
-            <td style="padding:6px 0">${phone || '-'}</td>
+            <td style="padding:6px 0">${escapeHtml(phone) || '-'}</td>
           </tr>
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Message</td>
-            <td style="padding:6px 0;white-space:pre-wrap">${message}</td>
+            <td style="padding:6px 0;white-space:pre-wrap">${escapeHtml(message)}</td>
           </tr>
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Submitted</td>
