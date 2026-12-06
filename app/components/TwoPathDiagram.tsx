@@ -1,5 +1,3 @@
-import { ArrowDown } from 'lucide-react';
-
 type Node = { title: string; line: string };
 
 const START: Node = {
@@ -29,11 +27,27 @@ function NodeCard({ node, emphasis = false }: { node: Node; emphasis?: boolean }
   );
 }
 
-/** Phone connector: a single down arrow between stacked nodes. */
-function DownArrow() {
+/**
+ * Phone connector (below md). The two path cards stack, so a gold rail on their left joins them
+ * as parallel options. split: from the center of the node above, across to the rail, then down
+ * into it. join: from the rail, across to the center, then down to the node below.
+ */
+function RailConnector({ variant }: { variant: 'split' | 'join' }) {
   return (
-    <div aria-hidden="true" className="flex justify-center py-3 text-gold md:hidden">
-      <ArrowDown size={22} strokeWidth={1.75} />
+    <div aria-hidden="true" className="relative h-8 md:hidden">
+      {variant === 'split' ? (
+        <>
+          <span className="absolute top-0 left-1/2 h-4 w-0.5 -translate-x-1/2 bg-gold" />
+          <span className="absolute top-4 right-1/2 left-3 h-0.5 bg-gold" />
+          <span className="absolute top-4 bottom-0 left-3 w-0.5 bg-gold" />
+        </>
+      ) : (
+        <>
+          <span className="absolute top-0 left-3 h-4 w-0.5 bg-gold" />
+          <span className="absolute top-4 right-1/2 left-3 h-0.5 bg-gold" />
+          <span className="absolute top-4 bottom-0 left-1/2 w-0.5 -translate-x-1/2 bg-gold" />
+        </>
+      )}
     </div>
   );
 }
@@ -70,19 +84,29 @@ export default function TwoPathDiagram({ className = '' }: { className?: string 
         <NodeCard node={START} emphasis />
       </div>
 
-      <DownArrow />
+      <RailConnector variant="split" />
       <BranchLines variant="split" />
 
-      {/* Padding instead of a column gap keeps each column centered at 25% and 75%, under the branch lines. */}
-      <ul className="grid list-none gap-4 p-0 md:grid-cols-2 md:gap-0">
+      {/* Padding instead of a column gap keeps each column centered at 25% and 75%, under the branch lines.
+          Below md the cards are indented, and each item draws its piece of the rail (through the gap below
+          it) and a tick into its card, as decorative pseudo-elements. */}
+      <ul className="grid list-none gap-4 p-0 pl-8 md:grid-cols-2 md:gap-0 md:pl-0">
         {PATHS.map((node) => (
-          <li key={node.title} className="md:px-4">
+          <li
+            key={node.title}
+            className={
+              'relative md:px-4 ' +
+              'before:absolute before:top-1/2 before:-left-5 before:h-0.5 before:w-5 before:bg-gold ' +
+              'after:absolute after:top-0 after:-bottom-4 after:-left-5 after:w-0.5 after:bg-gold ' +
+              'last:after:bottom-0 md:before:hidden md:after:hidden'
+            }
+          >
             <NodeCard node={node} />
           </li>
         ))}
       </ul>
 
-      <DownArrow />
+      <RailConnector variant="join" />
       <BranchLines variant="join" />
 
       <div className="mx-auto md:max-w-md">
