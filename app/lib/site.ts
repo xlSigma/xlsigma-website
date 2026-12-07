@@ -18,6 +18,7 @@ export const OG_IMAGE = {
 export const PUBLIC_PATHS = [
   '/',
   '/capabilities',
+  '/lean-six-sigma',
   '/semantic-to-action',
   '/private-ai',
   '/commercial',

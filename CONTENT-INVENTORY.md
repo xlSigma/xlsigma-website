@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix).
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience).
 
 ---
 
@@ -61,6 +61,7 @@ Senior-level consulting and technology services for commercial and government cl
 ## Navigation
 - Home{{→ /}}
 - Capabilities{{→ /capabilities}}
+- Lean Six Sigma{{→ /lean-six-sigma}}
 - Semantic-to-Action™{{→ /semantic-to-action}}
 - Private AI{{→ /private-ai}}
 - Commercial{{→ /commercial}}
@@ -228,7 +229,7 @@ Domain by domain. Process by process. Outcome by outcome.
 Private AI {{→ /private-ai}}
 - 01
 ### Lean Six Sigma / DMAIC / Continuous Improvement
-DMAIC-driven process transformation led by a certified Lean Six Sigma Master Black Belt. From rapid kaizen events to enterprise-wide deployment programs, with governance, metrics, and training infrastructure. This is the discipline behind every other capability on this page.
+DMAIC-driven process transformation led by a certified Lean Six Sigma Master Black Belt. From rapid kaizen events to enterprise-wide deployment programs, with governance, metrics, and training infrastructure. This is the discipline behind every other capability on this page. Lean Six Sigma for the AI Era{{→ /lean-six-sigma}}
 - 02
 ### AI, Agents & Intelligent Automation
 Design and deployment of AI agents, RPA, and intelligent automation solutions that orchestrate work across systems, apply business rules, support human-in-the-loop decisions, and reduce repetitive effort while preserving appropriate controls and oversight.
@@ -676,6 +677,44 @@ Talk With xlSigma {{→ /contact}}Explore Our AI & Technology Capabilities{{→ 
 
 ---
 
+## Lean Six Sigma for the AI Era (`/lean-six-sigma`)
+
+Added 2026-12-07 (Wave 2 of Lean Six Sigma visibility; copy approved verbatim by Andres in Claude Chat). Not in the top navigation; linked from the Capabilities Lean Six Sigma row, the footer, and the sitemap. Sector-neutral. No before/after workflow diagram: no primary records exist for the change-order project, so only facts already on the Government page are used.
+
+Meta title: Lean Six Sigma for the AI Era | xlSigma
+Meta description: How xlSigma applies Lean Six Sigma when AI is part of the work: trustworthy evidence, tested change, and controls that keep results in place.
+
+[image alt: xlSigma medallion]
+# Lean Six Sigma for the AI Era
+AI accelerates analysis. xlSigma turns it into verified improvement and sustained performance.
+How We Work
+Lean Six Sigma is xlSigma's transformation discipline. Semantic-to-Action™ is our AI transformation architecture.
+We combine Lean Six Sigma discipline with operational expertise, AI and change leadership to solve material business and mission problems. We establish trustworthy evidence, test causes and interventions with the people who do the work, and build the ownership and control that keep results in place.
+DMAIC
+## Five Questions Behind Every Engagement
+1. Define | What outcome matters?
+2. Measure | What evidence can we trust?
+3. Analyze | What causes the gap?
+4. Improve | What change works in practice?
+5. Control | Who sustains the result and responds to drift?
+## Where AI Fits
+We don't require process redesign before implementing AI. We bring the expertise to recognize when it matters.
+Start with an AI Opportunity & Value Assessment {{→ /contact?topic=ai-assessment}}
+What the assessment covers {{→ /capabilities#ai-assessment}}
+Leadership Experience
+150+ days | Under 70 days (visual figure pair; the figures and the arrow between them are hidden from assistive technology)
+[sr-only: Change-order cycle time went from 150+ days to under 70 days.]
+Change-order cycle time
+## Redesigning a Logistics Change-Order Process
+Andres Slack, xlSigma's President, redesigned the change-order process for a large logistics program, cutting cycle time from more than 150 days to under 70 days. He paired Lean Six Sigma process redesign with tracking tools built in Excel, SharePoint, and SQL.
+Leadership experience, delivered with Calibre Systems Inc. Not an xlSigma LLC engagement.
+More leadership experience {{→ /government-contracting#past-performance}}
+Our approach is informed by Dr. Ken Feldman's *Smarter Systems, Same Old Problems: What AI Can't Do - But What You Can*{{→ https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2, new tab, sr-only " (opens in a new tab)"}}, alongside established Lean Six Sigma practice.
+## Let's examine the system behind your operational challenge.
+Contact Us {{→ /contact}}
+
+---
+
 ## Private AI (`/private-ai`)
 
 Added 2026-11-04 (approved by Andres, copy verbatim from the approved handoff). Sector-neutral offering page. "Operationalizing AI" in the eyebrow is plain text: the site has no Operationalizing AI page or anchor (it appears only as a Home hero list item).
@@ -805,8 +844,9 @@ We understand the prime-sub relationship. xlSigma integrates seamlessly into you
 - Fills capability gaps in operations excellence, process improvement, automation, and analytics
 - Augments proposal teams with differentiated technical content
 - Scales engagement size to fit subcontract scope and timeline
-Track Record
-## Selected Past Performance
+Leadership Experience
+## Selected Experience of Our Leaders
+Engagements delivered by xlSigma's leaders. Work done with a prior employer is noted on each entry.
 -
 ### U.S. Army / ARCENT
 Reengineered LOGCAP logistics change-order process in the Afghanistan theater (with Calibre Systems Inc.). Cut cycle time from 150+ days to under 70 days. Built supporting EUC tools (Excel, SharePoint, SQL database).
@@ -833,7 +873,7 @@ Enterprise Lean Six Sigma deployment. Built governance, metrics capture and repo
 - Federal
 -
 ### Top-Tier Financial Institutions
-Designed and deployed AI/RPA solutions automating bank operations such as paper check processing, invoicing, and KYC process. Supported regulatory consent-order remediation through process and data diagnostics.
+Designed and deployed AI/RPA solutions automating bank operations such as paper check processing, invoicing, and KYC process (with Citi, Discover, and TD Bank). Supported regulatory consent-order remediation through process and data diagnostics.
 - AI/RPA
 - Regulatory Compliance
 - KYC

@@ -375,6 +375,22 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Open items:**
 - Follow-up PR after the trial ends: drop flagged submissions (still answer 200) instead of emailing them, based on what the tagged emails show
 
+### Session 19 - 2026-12-07 (Lean Six Sigma visibility, Wave 2)
+**Goal:** Publish the approved /lean-six-sigma page and relabel the Government past-performance section as leadership experience, using copy Andres approved verbatim in Claude Chat on 2026-12-07 (OB1 "Wave 2 copy deck FULLY APPROVED").
+
+**What was done:**
+- Branch `feature/lean-six-sigma-page`, PR to `main` (not merged)
+- New `app/lean-six-sigma/page.tsx`, "Lean Six Sigma for the AI Era", seven sections built from the ui primitives (hero, How We Work pull quote, DMAIC five questions, Where AI Fits with the two assessment buttons, Leadership Experience card, Feldman source line, closing CTA). Metadata through `pageMetadata()`; `/lean-six-sigma` added to `PUBLIC_PATHS` after `/capabilities`. Not in the top nav
+- The leadership card's figure pair ("150+ days", arrow, "Under 70 days") is hidden from assistive technology and replaced by sr-only text; it stacks vertically at every width so the figures never wrap mid-phrase
+- Capabilities: the Lean Six Sigma row gained a "Lean Six Sigma for the AI Era" link through an optional `link` field on the row data
+- Footer: "Lean Six Sigma" between Capabilities and Semantic-to-Action™. The NavBar is unchanged, so the footer now lists nine links and the header eight. This ends the Session 11 header and footer parity rule
+- Government: eyebrow "Leadership Experience", heading "Selected Experience of Our Leaders" (id `past-performance` kept, plus `scroll-mt-20` for the new link), a muted intro line, and "(with Citi, Discover, and TD Bank)" on the Top-Tier Financial Institutions entry
+- CONTENT-INVENTORY.md and HANDOFF.md (routes table) updated in the same PR
+
+**Decisions made:**
+- No before/after workflow diagram: no primary records exist for the change-order project, so a step-by-step diagram would be invented. The page uses only facts already on the Government page
+- The new page stays sector-neutral (no program, theater, or agency names); "Calibre Systems Inc." appears only in the leadership-experience label
+
 ---
 
 ## Pending / Future Work
