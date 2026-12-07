@@ -1,17 +1,13 @@
 import { Resend } from 'resend';
 import type { NextRequest } from 'next/server';
 import { escapeHtml } from '../../lib/escapeHtml';
+import { singleLine } from '../../lib/singleLine';
 
 // Known ?topic= values (see TOPICS in app/contact/page.tsx) and the prefix each adds to the email subject.
 const TOPIC_SUBJECT_TAGS: Record<string, string> = {
   'private-ai':    'Private AI | ',
   'ai-assessment': 'AI Assessment | ',
 };
-
-// Collapse CR, LF, and other control characters to spaces so user input cannot add header lines.
-function singleLine(value: string): string {
-  return value.replace(/[\u0000-\u001f\u007f]+/g, ' ').trim();
-}
 
 export async function POST(request: NextRequest) {
   try {

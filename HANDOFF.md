@@ -184,8 +184,9 @@ Form fields:
 Submissions trigger an HTML email via Resend to CONTACT_NOTIFY_EMAIL. The server route requires
 name, email, and message. The page also marks company required. Every user-supplied field placed in
 the email HTML goes through `escapeHtml` (app/lib/escapeHtml.ts, shared with the Careers route), so
-markup arrives as literal text. The name in the subject line has CR, LF, and other control characters
-collapsed to spaces, so it cannot add header lines.
+markup arrives as literal text. The name in the subject line goes through `singleLine`
+(app/lib/singleLine.ts, also shared with the Careers route), which collapses CR, LF, and other control
+characters to spaces, so it cannot add header lines.
 
 Topic links (`/contact?topic=...`). Two keys are known. Each prefills the message (editable) and tags
 the notification subject:
@@ -217,7 +218,9 @@ Form fields (as shown on the page):
 - Resume (required; PDF, DOC, or DOCX; max 5 MB; uploaded to Vercel Blob)
 
 Submissions upload the resume to Vercel Blob (signed URL) and send an HTML notification email via
-Resend to JOIN_US_NOTIFY_EMAIL.
+Resend to JOIN_US_NOTIFY_EMAIL. The notice subject is "New Talent Application | {name}", with the name
+passed through `singleLine` (control characters collapsed to spaces); body fields go through
+`escapeHtml`.
 
 After the internal notice succeeds, the route sends the applicant a confirmation email (HTML and plain
 text) from CAREERS_CONFIRM_FROM ("xlSigma Talent Community <talent@xlsigma.com>"), with replyTo
