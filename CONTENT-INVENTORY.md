@@ -964,8 +964,9 @@ Message *
 [placeholder: Describe your challenge or what you are looking for...]
 [prefill when the URL has ?topic=private-ai (added 2026-11-04), editable: I'd like to discuss our private AI requirements.]
 [prefill when the URL has ?topic=ai-assessment (added 2026-11-30), editable: We'd like to discuss an AI Opportunity & Value Assessment.]
+[honeypot field, never visible (added 2026-12-07): label "Website", positioned off-screen, aria-hidden, out of the Tab order]
 Send Message
-Notification email subject (not visible on the site): "New Contact Form Submission | {name}", prefixed with "Private AI | " when the topic is private-ai and with "AI Assessment | " when the topic is ai-assessment. Other topic values are ignored.
+Notification email subject (not visible on the site): "New Contact Form Submission | {name}", prefixed with "Private AI | " when the topic is private-ai and with "AI Assessment | " when the topic is ai-assessment. Other topic values are ignored. During the bot-protection trial a flagged submission adds "[Suspected bot] " before any topic prefix, and the email body gets a "Flag reason" row (honeypot, botid, or both).
 ## Contact Information
 - Call or text:
 - (813) 539-8229

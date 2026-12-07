@@ -359,9 +359,26 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Decisions made:**
 - Contact spam protection stays out of scope (separate PR B)
 
+### Session 18 - 2026-12-07 (Contact bot protection, trial mode)
+**Goal:** Apply Andres's 2026-12-07 decision on the gibberish /contact submissions (9 since 2026-11-01; Careers has had none): a honeypot plus Vercel BotID Basic, in a 14-day trial that tags flagged submissions instead of dropping them.
+
+**What was done:**
+- Branch `fix/contact-bot-protection` off `main` (`7a882c7`)
+- Honeypot: a "website" field in the Contact form state, JSON body, and reset, inside an off-screen `aria-hidden` container; the input has `tabIndex={-1}` and `autoComplete="off"` and its "Website" label is never visible
+- BotID (`botid` package, Basic level only, Deep Analysis off): `instrumentation-client.ts` protects `POST /api/contact`; the route calls `checkBotId()`. Both sides pin `checkLevel: 'basic'`. No `withBotId` wrapper, because Vercel's current get-started guide says it is no longer needed
+- Route: collects flag reasons ("honeypot", "botid"), prefixes the subject with "[Suspected bot] " ahead of any topic tag, adds an escaped "Flag reason" row, logs only the reasons, and returns 200 either way. A `checkBotId()` error counts as not flagged (fail open)
+- HANDOFF.md Contact Form section and CONTENT-INVENTORY.md Contact section updated. No visible copy changes; Careers untouched
+
+**Decisions made:**
+- Trial: flagged submissions are still emailed for 14 days after this PR merges (trial end = merge date + 14 days; 2026-12-21 if it merges on 2026-12-07, correct this date at merge)
+
+**Open items:**
+- Follow-up PR after the trial ends: drop flagged submissions (still answer 200) instead of emailing them, based on what the tagged emails show
+
 ---
 
 ## Pending / Future Work
 
 - [ ] Review the DMARC aggregate reports sent to dmarc@xlsigma.com and decide on moving `_dmarc` to `p=quarantine` in 2 to 4 weeks (between 2026-12-14 and 2026-12-28); a DNS change that needs Andres's approval. See HANDOFF.md
+- [ ] Contact bot-protection trial (Session 18): when 14 days have passed since the merge, review the "[Suspected bot]" emails and open the follow-up PR that drops flagged submissions
 - [ ] Add more sessions to this log as work continues

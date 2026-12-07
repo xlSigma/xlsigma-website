@@ -37,6 +37,7 @@ function ContactForm({ topic }: { topic: Topic | null }) {
     email:   '',
     phone:   '',
     message: topic ? TOPICS[topic] : '',
+    website: '', // honeypot, see the hidden field below
   });
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) {
@@ -61,7 +62,7 @@ function ContactForm({ topic }: { topic: Topic | null }) {
       });
       if (res.ok) {
         setState('success');
-        setForm({ name: '', company: '', email: '', phone: '', message: '' });
+        setForm({ name: '', company: '', email: '', phone: '', message: '', website: '' });
       } else {
         setState('error');
       }
@@ -118,6 +119,16 @@ function ContactForm({ topic }: { topic: Topic | null }) {
                       className={`${INPUT_CLASS} resize-none`}
                     />
                   </Field>
+
+                  {/* Honeypot. Off-screen (not display:none, which some bots skip) and hidden from
+                      assistive technology and the Tab order; people never see or fill it in. */}
+                  <div aria-hidden="true" className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden">
+                    <label htmlFor="contact-website">Website</label>
+                    <input
+                      id="contact-website" name="website" type="text" value={form.website} onChange={handleChange}
+                      tabIndex={-1} autoComplete="off"
+                    />
+                  </div>
 
                   {state === 'error' && (
                     <p className="text-sm text-red-700" role="alert">
