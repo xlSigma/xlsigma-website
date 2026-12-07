@@ -2,6 +2,7 @@ import { put, issueSignedToken, presignUrl } from '@vercel/blob';
 import { Resend } from 'resend';
 import type { NextRequest } from 'next/server';
 import { escapeHtml } from '../../lib/escapeHtml';
+import { singleLine } from '../../lib/singleLine';
 
 const ALLOWED_MIME = [
   'application/pdf',
@@ -88,7 +89,7 @@ export async function POST(request: NextRequest) {
     const result = await resend.emails.send({
       from,
       to,
-      subject: `New Talent Application - ${name}`,
+      subject: `New Talent Application | ${singleLine(name)}`,
       html: `
         <h2 style="font-family:sans-serif;color:#1B3F7A;margin-bottom:16px">
           New Talent Community Application

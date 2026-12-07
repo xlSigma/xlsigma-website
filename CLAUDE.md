@@ -344,8 +344,20 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - The PR #59 before and after screenshots are hosted on a separate `pr-assets` branch (images only, never merged), so they stay out of `main`
 
 **Open items:**
-- PR #59 and PR #60 await Andres's review and merge approval
-- The Careers internal notice subject also contains the applicant name; it was left as is (no behavior change to Careers in PR #60)
+- Resolved: PR #59 merged as `4ec9ea7` and PR #60 as `ca5eced`
+- Resolved in Session 17 (`fix/careers-subject-cleanup`): the Careers internal notice subject also contains the applicant name; it was left as is (no behavior change to Careers in PR #60)
+
+### Session 17 - 2026-12-07 (Careers notice subject cleanup)
+**Goal:** Apply Andres's 2026-12-07 decision: share `singleLine()` between both form routes and clean up the Careers internal notice subject.
+
+**What was done:**
+- Branch `fix/careers-subject-cleanup` off `main` (`ca5eced`): `singleLine()` moved from `app/api/contact/route.ts` to `app/lib/singleLine.ts` (same regex and comment) and imported by both routes. Contact behavior is unchanged
+- The Careers internal notice subject changed from "New Talent Application - {name}" to "New Talent Application | {name}", with the name passed through `singleLine`, matching the Contact subject's separator and header safety
+- The applicant confirmation email is unchanged (fixed subject; the first name appears only in the body, escaped in the HTML)
+- HANDOFF.md Contact and Careers sections name the shared helper and the new Careers subject. CONTENT-INVENTORY.md is unchanged (it does not record the Careers notice subject; no copy changes)
+
+**Decisions made:**
+- Contact spam protection stays out of scope (separate PR B)
 
 ---
 
