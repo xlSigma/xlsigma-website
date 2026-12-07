@@ -201,6 +201,28 @@ app/api/contact/route.ts; add a new topic to both. Unknown values are ignored on
 route and never echoed. The form reads the parameter inside a Suspense boundary whose fallback is the
 form without a prefill, so /contact still prerenders and is unchanged without the parameter.
 
+Bot protection (added 2026-12-07, Session 18). Two checks run on every submission:
+
+- Honeypot. The form has a "website" field inside an off-screen container (not display:none) with
+  `aria-hidden="true"`; the input has `tabIndex={-1}` and `autoComplete="off"`, and its label is never
+  visible. People never fill it in, so any value flags the submission as "honeypot".
+- Vercel BotID, Basic level only (free; Deep Analysis stays off). `instrumentation-client.ts` at the
+  repo root calls `initBotId` to protect `{ path: '/api/contact', method: 'POST' }`, and the route
+  calls `checkBotId()`. Both sides pin `checkLevel: 'basic'`, which takes precedence over the Vercel
+  dashboard setting; the two must match. `isBot` flags the submission as "botid". If `checkBotId()`
+  throws, the submission is treated as not flagged (fail open). The `withBotId` wrapper in
+  next.config is not used: Vercel's current docs say it routes BotID requests automatically and the
+  wrapper is no longer needed. In `next dev`, `checkBotId()` always returns not a bot. A request sent
+  without the BotID client (curl, or fetch from outside the site) is flagged in deployed builds. Any
+  other path that calls `checkBotId()` must also be listed in `protect`, or every request is flagged.
+
+Trial mode (14 days from the merge of the PR that added this). A flagged submission is still emailed
+with "[Suspected bot] " in front of the subject (before any topic prefix, for example
+"[Suspected bot] AI Assessment | New Contact Form Submission | name") and a "Flag reason" row in the
+body. The API returns 200 either way, so a bot learns nothing. The route logs only the flag reasons,
+never field contents. A follow-up PR after the trial drops flagged submissions instead of sending
+them.
+
 ---
 
 ## Careers / Join Us Form

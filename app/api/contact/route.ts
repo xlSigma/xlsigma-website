@@ -1,4 +1,5 @@
 import { Resend } from 'resend';
+import { checkBotId } from 'botid/server';
 import type { NextRequest } from 'next/server';
 import { escapeHtml } from '../../lib/escapeHtml';
 import { singleLine } from '../../lib/singleLine';
@@ -8,6 +9,19 @@ const TOPIC_SUBJECT_TAGS: Record<string, string> = {
   'private-ai':    'Private AI | ',
   'ai-assessment': 'AI Assessment | ',
 };
+
+type FlagReason = 'honeypot' | 'botid';
+
+/** Vercel BotID, Basic level (must match instrumentation-client.ts). Fails open: an error is treated as not a bot. */
+async function botIdFlagged(): Promise<boolean> {
+  try {
+    const verification = await checkBotId({ advancedOptions: { checkLevel: 'basic' } });
+    return verification.isBot;
+  } catch (err) {
+    console.error('[contact/route] checkBotId failed, treating as not flagged:', err);
+    return false;
+  }
+}
 
 export async function POST(request: NextRequest) {
   try {
@@ -21,9 +35,20 @@ export async function POST(request: NextRequest) {
     // Only known topics tag the subject. Any other value is ignored and never echoed.
     const topic    = typeof body.topic === 'string' ? body.topic : '';
     const topicTag = Object.hasOwn(TOPIC_SUBJECT_TAGS, topic) ? TOPIC_SUBJECT_TAGS[topic] : '';
+    // Honeypot: the "website" field is hidden from people, so any value means a bot filled it in.
+    const website  = typeof body.website === 'string' ? body.website.trim() : '';
 
     if (!name || !email || !message) {
       return Response.json({ error: 'Name, email, and message are required.' }, { status: 400 });
+    }
+
+    // 14-day trial: flagged submissions are still emailed, tagged, and answered with 200.
+    const flags: FlagReason[] = [];
+    if (website) flags.push('honeypot');
+    if (await botIdFlagged()) flags.push('botid');
+    const flagTag = flags.length ? '[Suspected bot] ' : '';
+    if (flags.length) {
+      console.log('[contact/route] Suspected bot, flag reasons:', flags.join(', '));
     }
 
     const resend = new Resend(process.env.RESEND_API_KEY);
@@ -35,7 +60,7 @@ export async function POST(request: NextRequest) {
     const result = await resend.emails.send({
       from,
       to,
-      subject: `${topicTag}New Contact Form Submission | ${singleLine(name)}`,
+      subject: `${flagTag}${topicTag}New Contact Form Submission | ${singleLine(name)}`,
       html: `
         <h2 style="font-family:sans-serif;color:#1B3F7A;margin-bottom:16px">
           New Contact Form Submission
@@ -64,7 +89,11 @@ export async function POST(request: NextRequest) {
           <tr>
             <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Submitted</td>
             <td style="padding:6px 0">${new Date().toUTCString()}</td>
-          </tr>
+          </tr>${flags.length ? `
+          <tr>
+            <td style="padding:6px 20px 6px 0;font-weight:600;color:#1B3F7A;vertical-align:top">Flag reason</td>
+            <td style="padding:6px 0">${escapeHtml(flags.join(', '))}</td>
+          </tr>` : ''}
         </table>
       `,
     });
