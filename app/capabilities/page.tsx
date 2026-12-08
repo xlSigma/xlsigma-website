@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import SemanticToActionDiagram from '../components/SemanticToActionDiagram';
 import Section from '../components/ui/Section';
@@ -26,6 +27,7 @@ const CAPABILITIES = [
            'Black Belt. From rapid kaizen events to enterprise-wide deployment programs, ' +
            'with governance, metrics, and training infrastructure. ' +
            'This is the discipline behind every other capability on this page.',
+    link:  { href: '/lean-six-sigma', label: 'Lean Six Sigma for the AI Era' },
   },
   {
     title: 'AI, Agents & Intelligent Automation',
@@ -343,8 +345,21 @@ export default function CapabilitiesPage() {
       <Section variant="white">
         <ContentContainer>
           <CapabilityList>
-            {CAPABILITIES.map(({ title, desc }, i) => (
-              <CapabilityRow key={title} index={i + 1} title={title}>{desc}</CapabilityRow>
+            {CAPABILITIES.map(({ title, desc, link }, i) => (
+              <CapabilityRow key={title} index={i + 1} title={title}>
+                {desc}
+                {link && (
+                  <>
+                    {' '}
+                    <Link
+                      href={link.href}
+                      className="font-semibold text-(--fg) underline decoration-(--accent) underline-offset-4 hover:decoration-2"
+                    >
+                      {link.label}
+                    </Link>
+                  </>
+                )}
+              </CapabilityRow>
             ))}
           </CapabilityList>
         </ContentContainer>

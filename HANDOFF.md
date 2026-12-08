@@ -62,10 +62,11 @@ A Claude Code preview config lives in `.claude/launch.json` (port 3001). It is n
 |--------------------------|-----------------------------------------|----------------------------------------------------------|
 | /                        | app/page.tsx                            | Homepage, banner hero, private sector audience           |
 | /capabilities            | app/capabilities/page.tsx               | All 10 capabilities, hub diagram, Semantic-to-Action diagram |
+| /lean-six-sigma          | app/lean-six-sigma/page.tsx             | Lean Six Sigma for the AI Era, sector-neutral, not in the top nav (added 2026-12-07) |
 | /semantic-to-action      | app/semantic-to-action/page.tsx         | Long-form Semantic-to-Action explainer (16 sections)     |
 | /private-ai              | app/private-ai/page.tsx                 | Private AI offering page, sector-neutral (added 2026-11-04) |
 | /commercial              | app/commercial/page.tsx                 | Commercial enterprises audience                          |
-| /government-contracting  | app/government-contracting/page.tsx     | Federal primes audience, past performance                |
+| /government-contracting  | app/government-contracting/page.tsx     | Federal primes audience, leaders' experience (#past-performance) |
 | /careers                 | app/careers/page.tsx                    | Talent community page and application form               |
 | /contact                 | app/contact/page.tsx                    | Contact form and details                                 |
 | /sitemap.xml             | app/sitemap.ts                          | Generated from PUBLIC_PATHS in app/lib/site.ts           |

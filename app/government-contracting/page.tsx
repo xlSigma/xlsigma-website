@@ -63,7 +63,7 @@ const PAST_PERFORMANCE = [
   {
     client:  'Top-Tier Financial Institutions',
     summary: 'Designed and deployed AI/RPA solutions automating bank operations ' +
-			 'such as paper check processing, invoicing, and KYC process. ' +
+			 'such as paper check processing, invoicing, and KYC process (with Citi, Discover, and TD Bank). ' +
              'Supported regulatory consent-order remediation through process and data diagnostics.',
     tags:    ['AI/RPA', 'Regulatory Compliance', 'KYC', 'Financial Services'],
   },
@@ -182,9 +182,12 @@ export default function GovernmentContractingPage() {
       <Section variant="paper" aria-labelledby="past-performance">
         <ContentContainer>
           <div className="mb-12 lg:mb-16">
-            <Eyebrow className="mb-5">Track Record</Eyebrow>
+            <Eyebrow className="mb-5">Leadership Experience</Eyebrow>
             <Rule variant="gold" className="mb-6" />
-            <Headline id="past-performance" level={2} size="xl">Selected Past Performance</Headline>
+            <Headline id="past-performance" level={2} size="xl" className="scroll-mt-20">Selected Experience of Our Leaders</Headline>
+            <p className="mt-5 max-w-2xl text-lead text-(--fg-muted)">
+              Engagements delivered by xlSigma&apos;s leaders. Work done with a prior employer is noted on each entry.
+            </p>
           </div>
           <ol className="border-b border-(--rule)">
             {PAST_PERFORMANCE.map(({ client, summary, tags }) => (
