@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can").
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can"), site-wide bullet punctuation (2026-12-09: content bullets take no terminal period, by majority; 29 single-sentence bullets on Capabilities, /lean-six-sigma, /semantic-to-action, and Careers lost their final period; multi-sentence bullets are unchanged pending review).
 
 ---
 
@@ -264,7 +264,7 @@ These are not marketing claims. They are structural advantages built into how xl
 - Lean Six Sigma Master Black Belt (rare at small-business scale)
 - Full-stack delivery: strategy, design, build, implement, and train
 - AI transformation grounded in operational excellence
-- Our lean overhead lets us concentrate on top talent and results.
+- Our lean overhead lets us concentrate on top talent and results
 Where to Start
 ## AI Opportunity & Value Assessment
 ### Who it's for
@@ -299,11 +299,11 @@ The Problem
 ## AI is advancing faster than most organizations' ability to operationalize it.
 Many organizations have valuable data, capable technology, experienced people, documented processes, and growing access to AI.
 What they often lack is a common structure connecting them.
-- Information is fragmented across systems and documents.
-- Business terminology varies by function.
-- Policies are difficult to interpret consistently.
-- Processes contain unwritten knowledge.
-- Decision rights may depend on experience rather than explicit rules.
+- Information is fragmented across systems and documents
+- Business terminology varies by function
+- Policies are difficult to interpret consistently
+- Processes contain unwritten knowledge
+- Decision rights may depend on experience rather than explicit rules
 Then an AI agent is introduced and expected to understand all of it.
 That creates a fundamental problem:
 An AI agent cannot reliably operate a business it does not understand.
@@ -465,22 +465,22 @@ Six conceptual capabilities (not a fixed sequence). Implementations may combine,
 Illustrative example. All figures and thresholds are fictional.
 ### In a commercial setting
 A customer requests a $475 refund.
-1. Resolve: identifies the customer and the order across systems.
-2. Retrieve: pulls the transaction, contract terms, current refund policy, and evidence.
-3. Interpret: determines the applicable policy version, jurisdiction, and authoritative sources.
+1. Resolve: identifies the customer and the order across systems
+2. Retrieve: pulls the transaction, contract terms, current refund policy, and evidence
+3. Interpret: determines the applicable policy version, jurisdiction, and authoritative sources
 4. Determine: evaluates the refund rule against the facts. The eligibility conditions are met.
 5. Authorize: illustrative limits are AI agent up to $50, service representative up to $100, supervisor up to $1,000. A $475 refund requires human approval.
-6. Deliver: returns the context package to the AI agent.
+6. Deliver: returns the context package to the AI agent
 Result
 The agent recognizes the amount exceeds its authority, prepares the evidence, and routes the request to a supervisor. Independently, the refund workflow verifies the approver's authority and blocks any refund above the approver's limit. After approval, the workflow issues the refund, notifies the customer, records the transaction, and measures the outcome.
 ### In a government setting
 An applicant requests a 60-day extension on a filing deadline.
-1. Resolve: identifies the applicant and the case across records and case management systems.
-2. Retrieve: pulls the case file, governing regulation, current extension policy, and documentation.
-3. Interpret: determines the applicable policy version, program context, and authoritative sources.
+1. Resolve: identifies the applicant and the case across records and case management systems
+2. Retrieve: pulls the case file, governing regulation, current extension policy, and documentation
+3. Interpret: determines the applicable policy version, program context, and authoritative sources
 4. Determine: evaluates the extension rule against the facts. The qualifying conditions are met.
 5. Authorize: illustrative limits are analyst up to 30 days, supervisor up to 90 days. A 60-day extension requires supervisor approval.
-6. Deliver: returns the context package to the AI agent.
+6. Deliver: returns the context package to the AI agent
 Result
 The agent assembles the case summary and routes the request to a supervisor. Independently, the case workflow verifies the approver's authority and blocks any extension beyond the approver's limit. After approval, the workflow records the determination, notifies the applicant, and measures timeliness and compliance.
 The Difference
@@ -762,12 +762,12 @@ Process mining shows the process as systems record it. It misses the handoffs, w
 Some are waste. Others are improvements the formal process never adopted. We record each one the same way, so the team can tell which is which.
 Trigger: What prompts it | Action: What people do | Rationale: Why they do it | Consequence: What it costs or saves
 [list label: Process Walk Protocol]
-1. Start at the customer, and define what good looks like from there.
-2. Walk the physical flow of the work, including the waiting.
-3. Talk to the people doing the work.
-4. Map every handoff.
-5. Note the workarounds.
-6. Compare what we saw with what the AI analysis showed.
+1. Start at the customer, and define what good looks like from there
+2. Walk the physical flow of the work, including the waiting
+3. Talk to the people doing the work
+4. Map every handoff
+5. Note the workarounds
+6. Compare what we saw with what the AI analysis showed
 The Process Walk Protocol and the workaround record, Feldman, Ch. 7
 Sustainment
 ## Monitoring Detects. People Respond.
@@ -1075,15 +1075,15 @@ This role is responsible for leading or supporting consulting engagements that d
 Day-to-day activities may include conducting assessments and analyses, mapping and optimizing business processes, facilitating workshops with client leadership and cross-functional teams, and preparing clear, actionable deliverables such as roadmaps, business cases, operating models, requirements documents, and performance dashboards.
 The Senior Management Consultant will collaborate with technical and business stakeholders, mentor project team members, and help build reusable frameworks, tools, and methodologies that support xlSigma's service offerings. This role may also contribute to business development efforts by supporting proposals, participating in client presentations, and identifying opportunities to expand engagement scope and impact.
 ## Qualifications
-- Typically 10 or more years of professional experience, including significant time in management consulting, process improvement, or transformation delivery roles.
-- Strong analytical skills with the ability to interpret complex data, develop insights, and translate findings into practical recommendations.
-- Demonstrated expertise in management consulting or internal consulting and transformation roles, including client-facing leadership, engagement delivery, and stakeholder management.
-- Experience in finance-related analysis, such as building business cases, ROI models, and cost-benefit analyses to support transformation initiatives.
-- Expertise in business process design and improvement, including current-state / future-state process mapping, performance measurement, and application of Lean Six Sigma methods.
-- Solid understanding of AI, automation, and RPA concepts and their application in operational and process improvement contexts, including the ability to develop benefit, cost, and risk analyses and define detailed requirements for SMEs who design or implement technical AI/automation/RPA solutions.
-- Proven track record leading or supporting projects in one or more domains such as manufacturing, healthcare, financial services, IT, or government programs.
-- Excellent communication, presentation, and facilitation skills, with the ability to work collaboratively with senior leadership and diverse cross-functional teams.
-- Advanced degree and professional certifications, such as MBA, Lean Six Sigma Master Black Belt, PMP, or related credentials, are a plus.
+- Typically 10 or more years of professional experience, including significant time in management consulting, process improvement, or transformation delivery roles
+- Strong analytical skills with the ability to interpret complex data, develop insights, and translate findings into practical recommendations
+- Demonstrated expertise in management consulting or internal consulting and transformation roles, including client-facing leadership, engagement delivery, and stakeholder management
+- Experience in finance-related analysis, such as building business cases, ROI models, and cost-benefit analyses to support transformation initiatives
+- Expertise in business process design and improvement, including current-state / future-state process mapping, performance measurement, and application of Lean Six Sigma methods
+- Solid understanding of AI, automation, and RPA concepts and their application in operational and process improvement contexts, including the ability to develop benefit, cost, and risk analyses and define detailed requirements for SMEs who design or implement technical AI/automation/RPA solutions
+- Proven track record leading or supporting projects in one or more domains such as manufacturing, healthcare, financial services, IT, or government programs
+- Excellent communication, presentation, and facilitation skills, with the ability to work collaboratively with senior leadership and diverse cross-functional teams
+- Advanced degree and professional certifications, such as MBA, Lean Six Sigma Master Black Belt, PMP, or related credentials, are a plus
 ## Engagement Terms and Vetting
 Talent community members are engaged as independent contractors (1099) on a project-by-project basis. Joining the talent community is not an offer of employment.
 Many federal engagements require U.S. citizenship, and some require the ability to obtain and maintain a security clearance. We match practitioners to engagements based on these client and prime-contractor requirements.

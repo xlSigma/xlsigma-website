@@ -90,7 +90,7 @@ const DIFFERENTIATORS = [
   'Lean Six Sigma Master Black Belt (rare at small-business scale)',
   'Full-stack delivery: strategy, design, build, implement, and train',
   'AI transformation grounded in operational excellence',
-  'Our lean overhead lets us concentrate on top talent and results.',
+  'Our lean overhead lets us concentrate on top talent and results',
 ];
 
 const ASSESSMENT = [
