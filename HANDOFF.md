@@ -62,7 +62,7 @@ A Claude Code preview config lives in `.claude/launch.json` (port 3001). It is n
 |--------------------------|-----------------------------------------|----------------------------------------------------------|
 | /                        | app/page.tsx                            | Homepage, banner hero, private sector audience           |
 | /capabilities            | app/capabilities/page.tsx               | All 10 capabilities, hub diagram, Semantic-to-Action diagram |
-| /lean-six-sigma          | app/lean-six-sigma/page.tsx             | Lean Six Sigma for the AI Era, sector-neutral, not in the top nav (added 2026-12-07) |
+| /lean-six-sigma          | app/lean-six-sigma/page.tsx             | Lean Six Sigma for the AI Era, sector-neutral, not in the top nav (added 2026-12-07, expanded 2026-12-09). Book cover: public/books/smarter-systems-same-old-problems-cover.jpg (600x858, from the OneDrive asset "Ken Feldman - Book Cover.avif", used with Dr. Feldman's written permission) |
 | /semantic-to-action      | app/semantic-to-action/page.tsx         | Long-form Semantic-to-Action explainer (16 sections)     |
 | /private-ai              | app/private-ai/page.tsx                 | Private AI offering page, sector-neutral (added 2026-11-04) |
 | /commercial              | app/commercial/page.tsx                 | Commercial enterprises audience                          |

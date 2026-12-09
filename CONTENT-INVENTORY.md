@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience).
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can").
 
 ---
 
@@ -679,26 +679,130 @@ Talk With xlSigma {{→ /contact}}Explore Our AI & Technology Capabilities{{→ 
 
 ## Lean Six Sigma for the AI Era (`/lean-six-sigma`)
 
-Added 2026-12-07 (Wave 2 of Lean Six Sigma visibility; copy approved verbatim by Andres in Claude Chat). Not in the top navigation; linked from the Capabilities Lean Six Sigma row, the footer, and the sitemap. Sector-neutral. No before/after workflow diagram: no primary records exist for the change-order project, so only facts already on the Government page are used.
+Added 2026-12-07 (Wave 2 of Lean Six Sigma visibility; copy approved verbatim by Andres in Claude Chat). Expanded 2026-12-09 (Wave 3; copy and layout approved verbatim by Andres in Claude Chat from the review draft "xlSigma Lean Six Sigma for the AI Era - Review Draft.html"). Built on Dr. Ken Feldman's book; his written permission (2026-12-09) covers the named models with chapter credits, the quotes, the cover image, his bio, his name in the Our Foundation headline, the four iSixSigma links, and his statement. Not in the top navigation; linked from the Capabilities Lean Six Sigma row, the footer, and the sitemap. Sector-neutral. No before/after workflow diagram: no primary records exist for the change-order project, so only facts already on the Government page are used.
+
+Typography: a non-breaking space joins "Ch." to its number everywhere, and "Level" to "3" in the Ch. 8 quote. `[br md+]` marks a line break shown at 768 px and wider only; below that the text wraps naturally.
 
 Meta title: Lean Six Sigma for the AI Era | xlSigma
 Meta description: How xlSigma applies Lean Six Sigma when AI is part of the work: trustworthy evidence, tested change, and controls that keep results in place.
 
 [image alt: xlSigma medallion]
 # Lean Six Sigma for the AI Era
-AI accelerates analysis. xlSigma turns it into verified improvement and sustained performance.
+AI accelerates analysis. [br md+] xlSigma turns it into verified improvement and sustained performance.
 How We Work
 Lean Six Sigma is xlSigma's transformation discipline. Semantic-to-Action™ is our AI transformation architecture.
 We combine Lean Six Sigma discipline with operational expertise, AI and change leadership to solve material business and mission problems. We establish trustworthy evidence, test causes and interventions with the people who do the work, and build the ownership and control that keep results in place.
+Why It Matters More Now
+## Faster Analysis Is Not Better Improvement
+"AI makes the capable more capable, and it makes the dysfunctional more visibly dysfunctional."
+Dr. Ken Feldman
+*Smarter Systems, Same Old Problems*, Foreword
+AI can find patterns, draft analyses, and flag anomalies in minutes. That speed is real. It does not decide which problem deserves attention, whether the data describes the work accurately, what actually causes a gap, or whether people will adopt a change and keep it. Those questions are where improvement succeeds or fails, and they are the questions Lean Six Sigma exists to answer.
+### Speed is not rigor.
+Fast analysis can skip the reflection that good decisions need. We protect that time, even when AI compresses the analytical work.
+The Speed Trap, Feldman, Ch. 4
+### Bad data scales too.
+AI absorbs measurement problems instead of flagging them. We verify the evidence before we scale the analysis.
+Feldman, Ch. 6
+### Culture decides results.
+Improvement programs rarely fail for lack of method. They fail on leadership, trust, and ownership, so we design for those from the first day.
+Feldman, Ch. 1 and 2
 DMAIC
 ## Five Questions Behind Every Engagement
+AI changes the work inside each phase. It does not remove the question each phase exists to answer. At the end of every phase, a sponsor decides whether the evidence is strong enough to move on.
+Phase | Before we move on | Where AI helps (column headings at 900 px and wider, hidden from assistive technology; below 900 px each row shows "Before we move on" and "Where AI helps" labels, which are screen-reader-only at 900 px and wider)
 1. Define | What outcome matters?
+   Before we move on: An agreed problem, a baseline, and a short set of measures drawn from customer or mission requirements, each with a named owner.
+   Where AI helps: Synthesizing documents, stakeholder input, and prior analyses.
 2. Measure | What evidence can we trust?
+   Before we move on: Data checked for accuracy, completeness, consistency, timeliness, and validity, then passed through six measurement gates, including a human sense-check, before it informs a decision.
+   Five Dimensions of Data Quality and Six Gates Before You Trust the Model, Feldman, Ch. 6
+   Where AI helps: Extracting, reconciling, and profiling data at scale.
 3. Analyze | What causes the gap?
+   Before we move on: Every AI-identified relationship treated as a hypothesis, screened for reverse causation, confounding, and coincidence, then tested against a walk of the actual process.
+   The Three Causal Traps, Feldman, Ch. 5
+   Where AI helps: Anomaly detection, pattern finding, process mining, and hypothesis generation.
 4. Improve | What change works in practice?
+   Before we move on: A pilot with success measures, side-effect measures, and a way back, plus an explicit decision on how much authority any AI receives.
+   Where AI helps: Simulating options, decision support, and intelligent automation.
 5. Control | Who sustains the result and responds to drift?
+   Before we move on: A control plan with all six elements, including a named person, not a role, as its owner, and a response chain that works beyond the dashboard.
+   The six-element Control Plan, Feldman, Ch. 8
+   Where AI helps: Continuous monitoring, exception detection, and alerts.
+A gate can reopen whenever new evidence changes the problem or the explanation. Walking the process with the people who do the work runs from Define through Control.
+People and AI
+## AI Prepares the Ground. People Make the Call.
+We divide the work using Dr. Ken Feldman's Three-Layer Model. AI leads the data layer, people own the judgment layer, and the analysis between them is a genuine collaboration.
+[list label: The Three-Layer Model]
+- Judgment | People
+  Set objectives and values, weigh trade-offs, authorize action, and own the consequences.
+- Analysis | Shared
+  AI finds patterns and drafts options. People supply context, challenge assumptions, and choose how to verify.
+- Data | AI
+  Retrieve, reconcile, summarize, and flag anomalies at a scale no team can match.
+The Three-Layer Model, Feldman, Ch. 4
+### AI works before the meeting. People work in it.
+AI prepares the analytical ground. Interpretation, debate, decision, and commitment happen in the room.
+Adapted from Feldman, Ch. 9
+### We measure time to resolution, not time to detection.
+Acting fast on an unverified cause makes the path to a real fix longer.
+Adapted from Feldman, Ch. 5
+### Autonomy matches consequence.
+The more consequential an AI action, the stronger the evidence, the clearer the authority, and the more explicit the human accountability it requires. When AI moves from informing to acting, Semantic-to-Action™{{→ /semantic-to-action}} governs the design.
+### Organizing judgment at scale
+As AI absorbs more of the analysis, good human judgment becomes the scarce resource. Dr. Feldman calls this the new scarcity: judgment at scale (Ch. 11). We organize it so it can keep pace:
+- Decision classes, with evidence requirements proportionate to consequence
+- Named owners and clear escalation paths
+- Decision records that capture the evidence, the authority used, and the outcome
+- Outcome reviews that measure decision quality, not just throughput
+Operational Reality
+## The Data Shows Where to Look. The Walk Shows What Is There.
+Process mining shows the process as systems record it. It misses the handoffs, waiting, workarounds, and judgment calls that never reach a transaction log. Our practitioners walk the process with the people who do the work, following Dr. Feldman's Process Walk Protocol.
+### Workarounds are evidence.
+Some are waste. Others are improvements the formal process never adopted. We record each one the same way, so the team can tell which is which.
+Trigger: What prompts it | Action: What people do | Rationale: Why they do it | Consequence: What it costs or saves
+[list label: Process Walk Protocol]
+1. Start at the customer, and define what good looks like from there.
+2. Walk the physical flow of the work, including the waiting.
+3. Talk to the people doing the work.
+4. Map every handoff.
+5. Note the workarounds.
+6. Compare what we saw with what the AI analysis showed.
+The Process Walk Protocol and the workaround record, Feldman, Ch. 7
+Sustainment
+## Monitoring Detects. People Respond.
+Improvements fade when detection is automated but response is not. Software can raise the alert. Acknowledging it, investigating, acting, and confirming the fix take people with clear ownership. We design that response before anyone relies on the dashboard.
+[list label: Alert-Response Chain] Alert generated | Acknowledged | Investigated | Action taken | Confirmed resolved
+The Alert-Response Chain: only the first step is automated. Feldman, Ch. 8
+"The gap to Level 3 is organizational, not technical."
+Dr. Ken Feldman
+*Smarter Systems, Same Old Problems*, Ch. 8
+[list label: Sustainability Maturity Model; a rising four-step ladder from 700 px, stacked with Level 4 on top below that]
+1 Reactive | No control system. Problems surface when someone complains.
+2 Detected | Monitoring is in place, but no structured response follows an alert.
+3 Controlled | Monitoring with a structured, owned response. | OUR HANDOVER STANDARD
+4 Adaptive | Monitoring with continuous learning that feeds back into the process. | THE PATH WE LEAVE IN PLACE
+The Sustainability Maturity Model, Feldman, Ch. 8. Every control plan we hand over names a person, not a role, as its owner.
+The Human Conditions
+## The Method Is Rarely What Fails
+Improvement seldom fails because of the wrong tools. It fails when people cannot challenge a conclusion, when leaders reward good news over accurate news, or when improvement time disappears under operational pressure. AI raises the stakes, because a confident, data-backed output makes dissent harder. We assess these conditions at the start of every engagement and build them throughout.
+### Safety to challenge
+People can question an analysis, an AI output, or a leader's view without penalty. Every review asks what the analysis might be missing.
+### Leaders who model it
+Leaders show intellectual humility, reward honest bad news, and meet failure with curiosity before blame.
+### Protected improvement time
+Process walks, reviews, and reflection are scheduled and are not the first thing cut when operations get busy.
+### Skepticism as information
+Experienced practitioners' doubts and resistance are investigated as evidence about the system, not managed as obstruction.
+### Commitment, not compliance
+The people who will run the changed process help diagnose it and decide on it, so the conclusion is theirs.
+### Trust as infrastructure
+Trust between colleagues, with leadership, and in AI tools is built through consistent behavior and treated as a design concern.
+Agreement without challenge is a warning sign, not a success signal.
+Informed by Feldman, Ch. 2, 9, and 10, and by Amy Edmondson's research on psychological safety.
 ## Where AI Fits
-We don't require process redesign before implementing AI. We bring the expertise to recognize when it matters.
+We don't require process redesign before implementing AI. [br md+] We bring the expertise to recognize when it matters.
+When AI moves from recommending to acting, [br md+] Semantic-to-Action™{{→ /semantic-to-action}} provides the architecture.
 Start with an AI Opportunity & Value Assessment {{→ /contact?topic=ai-assessment}}
 What the assessment covers {{→ /capabilities#ai-assessment}}
 Leadership Experience
@@ -709,7 +813,29 @@ Change-order cycle time
 Andres Slack, xlSigma's President, redesigned the change-order process for a large logistics program, cutting cycle time from more than 150 days to under 70 days. He paired Lean Six Sigma process redesign with tracking tools built in Excel, SharePoint, and SQL.
 Leadership experience, delivered with Calibre Systems Inc. Not an xlSigma LLC engagement.
 More leadership experience {{→ /government-contracting#past-performance}}
-Our approach is informed by Dr. Ken Feldman's *Smarter Systems, Same Old Problems: What AI Can't Do - But What You Can*{{→ https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2, new tab, sr-only " (opens in a new tab)"}}, alongside established Lean Six Sigma practice.
+Our Foundation
+## Grounded in Established Practice and the Work of Dr. Ken Feldman
+[aside label: A note from our President]
+A Note from Our President
+I trained under Dr. Ken Feldman. I joined Accenture's highly selective Lean Six Sigma practice in 2008, shortly after Accenture acquired George Group, the firm whose founder wrote the book that brought Lean and Six Sigma together. Every new consultant went through an intensive five-week program that Ken led, so that every client engagement was delivered the same disciplined way. I later earned my Master Black Belt and was certified by Ken.
+When Ken turned his attention to AI, his book became the natural foundation for how xlSigma works.
+Andres Slack
+President, xlSigma LLC
+[image alt: Front cover of Smarter Systems, Same Old Problems by Ken Feldman, Ph.D.]{{→ https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2, new tab, sr-only " (opens in a new tab)"}}
+Smarter Systems, Same Old Problems
+*What AI Can't Do - and What Only You Can*
+Ken Feldman, Ph.D. | 2026
+Get the book {{→ https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2, new tab, sr-only " (opens in a new tab)"}}
+Dr. Ken Feldman is a Lean Six Sigma Master Black Belt with more than 45 years of experience in process improvement, training, and coaching across healthcare, banking, manufacturing, and the public sector, including senior roles at GE Capital, Bank of America, Accenture, and Dr Pepper Snapple Group. He holds a Ph.D. in industrial engineering and psychology from the University of Miami.
+"Continuous improvement of processes has always been and will always be critical for organizations to survive. AI, properly used and integrated with the PEOPLE in an organization, will be the mechanism for achieving long term success and operational excellence."
+Dr. Ken Feldman
+The named models on this page come from Dr. Feldman's book and are used with his permission: the Three-Layer Model, the Speed Trap, the Process Walk Protocol and workaround record, the Alert-Response Chain, the Sustainability Maturity Model, and judgment at scale. DMAIC, measurement system analysis, and psychological safety research are established practice. How we combine them, our decision-gate evidence standard, and the integration with Semantic-to-Action™ are xlSigma's own.
+Further Reading by Dr. Feldman
+[each link opens in a new tab and carries screen-reader-only text: (opens in a new tab)]
+- What Continuous Improvement Programs Should Consider as Organizations Embrace AI{{→ https://www.isixsigma.com/artificial-intelligence/what-continuous-improvement-programs-should-consider-as-organizations-embrace-ai/}} iSixSigma
+- How AI Can Be Used in the DMAIC Process{{→ https://www.isixsigma.com/artificial-intelligence/how-ai-can-be-used-in-the-dmaic-process/}} iSixSigma
+- Can AI Replace Lean Six Sigma Master Black Belts?{{→ https://www.isixsigma.com/artificial-intelligence/can-ai-replace-lean-six-sigma-master-black-belts/}} iSixSigma
+- Preparing Your Workforce for the AI Revolution{{→ https://www.isixsigma.com/artificial-intelligence/preparing-your-workforce-for-the-ai-revolution/}} iSixSigma
 ## Let's examine the system behind your operational challenge.
 Contact Us {{→ /contact}}
 

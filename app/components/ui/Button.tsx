@@ -8,6 +8,8 @@ type Props = {
   type?: 'button' | 'submit';
   onClick?: () => void;
   disabled?: boolean;
+  /** Opens href in a new tab. Put screen-reader-only "(opens in a new tab)" text in the children. */
+  newTab?: boolean;
   className?: string;
 };
 
@@ -21,9 +23,16 @@ const VARIANTS = {
 } as const;
 
 export default function Button({
-  children, variant = 'primary', href, type = 'button', onClick, disabled, className = '',
+  children, variant = 'primary', href, type = 'button', onClick, disabled, newTab, className = '',
 }: Props) {
   const cls = `${BASE} ${VARIANTS[variant]} ${className}`;
+  if (href && newTab) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>
+        {children}
+      </a>
+    );
+  }
   if (href) {
     return <Link href={href} className={cls}>{children}</Link>;
   }

@@ -379,7 +379,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Publish the approved /lean-six-sigma page and relabel the Government past-performance section as leadership experience, using copy Andres approved verbatim in Claude Chat on 2026-12-07 (OB1 "Wave 2 copy deck FULLY APPROVED").
 
 **What was done:**
-- Branch `feature/lean-six-sigma-page`, PR to `main` (not merged)
+- Branch `feature/lean-six-sigma-page`, PR #63, squash-merged to `main` as `31f5721` (live 2026-12-07)
 - New `app/lean-six-sigma/page.tsx`, "Lean Six Sigma for the AI Era", seven sections built from the ui primitives (hero, How We Work pull quote, DMAIC five questions, Where AI Fits with the two assessment buttons, Leadership Experience card, Feldman source line, closing CTA). Metadata through `pageMetadata()`; `/lean-six-sigma` added to `PUBLIC_PATHS` after `/capabilities`. Not in the top nav
 - The leadership card's figure pair ("150+ days", arrow, "Under 70 days") is hidden from assistive technology and replaced by sr-only text; it stacks vertically at every width so the figures never wrap mid-phrase
 - Capabilities: the Lean Six Sigma row gained a "Lean Six Sigma for the AI Era" link through an optional `link` field on the row data
@@ -390,6 +390,26 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Decisions made:**
 - No before/after workflow diagram: no primary records exist for the change-order project, so a step-by-step diagram would be invented. The page uses only facts already on the Government page
 - The new page stays sector-neutral (no program, theater, or agency names); "Calibre Systems Inc." appears only in the leadership-experience label
+
+### Session 21 - 2026-12-09 (Lean Six Sigma visibility, Wave 3)
+**Goal:** Expand /lean-six-sigma into a full explanation of xlSigma's approach to Lean Six Sigma and AI, built on Dr. Ken Feldman's book *Smarter Systems, Same Old Problems*, using the review draft Andres approved in Claude Chat (2026-12-07 to 2026-12-09) as the verbatim copy and layout spec. OB1 records start with "xlsigma.com /lean-six-sigma Wave 3" and "Dr. Ken Feldman's WRITTEN PERMISSION".
+
+**What was done:**
+- Branch `feature/lss-wave-3` off `origin/main` (`4ae444f`), built in a separate git worktree so the open `feature/capabilities-statement-pdfs` branch (PR #65) was left untouched. PR to `main` (not merged)
+- `app/lean-six-sigma/page.tsx` now has 12 sections: hero (break after "AI accelerates analysis." from 768 px), How We Work (unchanged), Why It Matters More Now (Foreword pull quote, three cards), DMAIC expanded (gate and "Where AI helps" columns from 900 px, labeled stacks below), People and AI (Three-Layer Model, three operating rules, judgment at scale), Operational Reality (Process Walk Protocol, workaround record), Sustainment (Alert-Response Chain, Ch. 8 quote, four-level maturity ladder with Level 3 as our handover standard), The Human Conditions (six cards), Where AI Fits (new Semantic-to-Action™ line), Leadership Experience (unchanged), Our Foundation (President's note, book cover and "Get the book", bio, Ken's statement, attribution, four iSixSigma links), closing CTA (unchanged)
+- New asset `public/books/smarter-systems-same-old-problems-cover.jpg` (600x858, converted from the OneDrive AVIF), rendered with `next/image`
+- `PullQuote` gained an optional `cite` prop (renders figure, blockquote, figcaption); `Button` gained an optional `newTab` prop. Existing uses are unchanged
+- Subtitle fix: "What AI Can't Do - But What You Can" appeared only in the old source line, which this page replaces; the site now uses "What AI Can't Do - and What Only You Can". The homepage Feldman quote card shows only the title and was left as is
+- CONTENT-INVENTORY.md (full page copy) and HANDOFF.md (routes table, cover asset) updated in the same PR. Session 19 above now records the PR #63 merge
+
+**Decisions made:**
+- This entry is Session 21 because Session 20 is the Capabilities Statement PDFs entry on the open PR #65
+- The four Further Reading links open in a new tab with screen-reader-only text, matching the site's other external publication links
+- In the DMAIC rows the "Before we move on" and "Where AI helps" labels stay available to screen readers at 900 px and wider, where the visual column headings take over
+- The NavBar is out of scope (a separate decision)
+
+**Open items:**
+- PR B (`fix/bullet-punctuation`, parallel bullet punctuation site-wide) starts from `origin/main` after this PR merges
 
 ---
 
