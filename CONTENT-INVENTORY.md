@@ -1155,6 +1155,21 @@ Change (2026-12-09, approved by Andres): the audience note no longer names Busin
 
 ---
 
+## Unlisted: Capabilities Statements (PDF, added 2026-12-09)
+
+Static files, not pages. Not linked from the navbar, footer, or any page; not in `PUBLIC_PATHS` or the sitemap. The copy lives in the PDFs and their Word masters (OneDrive xlCapabilities folder) and is not duplicated here. The name is always "Capabilities Statement".
+
+- Commercial: `/docs/xlsigma-capabilities-statement.pdf`, from `xlSigma_Commercial_Capabilities_Statement_261209.pdf` (2 pages, "Rev Dec 2026"). Document title "xlSigma Capabilities Statement".
+- Federal: `/docs/xlsigma-federal-capabilities-statement.pdf`, from `xlSigma_Federal_Capabilities_Statement_261209.pdf` (1 page, "Rev Dec 2026"). Document title "xlSigma Federal Capabilities Statement".
+
+Approved by Andres on 2026-12-09, where the PDFs differ from site copy rules:
+- The federal statement uses (703) 969-8177 on purpose (DC-metro signal for federal buyers); the commercial statement uses (813) 539-8229.
+- The commercial statement keeps "Minority-Owned (Hispanic American, self-certified)". The site rule against minority-owned references covers page copy; these PDFs are not linked from any page.
+- The federal statement keeps "FDOT-Certified Small Business"; both keep the SAM.gov SDB self-certification.
+- The federal statement keeps the en dash after the "EXECUTIVE LEADERSHIP" heading ("... all three principals previously held Secret clearances").
+
+---
+
 ## Flags (observed, not changed)
 
 These conflict with, or sit near, the project constraints. Nothing here was edited.

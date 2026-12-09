@@ -391,6 +391,24 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - No before/after workflow diagram: no primary records exist for the change-order project, so a step-by-step diagram would be invented. The page uses only facts already on the Government page
 - The new page stays sector-neutral (no program, theater, or agency names); "Calibre Systems Inc." appears only in the leadership-experience label
 
+### Session 20 - 2026-12-09 (Capabilities Statement PDFs)
+**Goal:** Give both Capabilities Statements permanent public URLs for LinkedIn outreach in Reachium, whose brand profile "Resources" field accepts links only.
+
+**What was done:**
+- Branch `feature/capabilities-statement-pdfs`, PR to `main` (not merged)
+- `public/docs/xlsigma-capabilities-statement.pdf` (commercial, from `xlSigma_Commercial_Capabilities_Statement_261209.pdf`) and `public/docs/xlsigma-federal-capabilities-statement.pdf` (federal, from `xlSigma_Federal_Capabilities_Statement_261209.pdf`), copied byte for byte (SHA256 matched). Not linked from any page, not in the sitemap
+- Checked before publishing (report only, no PDF edits): page counts, tagging, document title and language, text extraction of the contact, UEI, CAGE, NAICS, and section headings, hidden metadata, dashes, "Capability Statement", stale entry-point names, principal-led wording, and past-result framing. The October commercial and November federal PDFs failed; Andres re-exported both from Word as 261209, tagged, with document titles and EN-US language
+- HANDOFF.md (Pages & Routes) and CONTENT-INVENTORY.md list both files and URLs
+
+**Decisions made:**
+- Keep the two URLs for every revision; replace the files in place
+- PDF contents are Andres's work outside the repo: publish only files he exported and approved
+- Phone, minority-owned, FDOT, SDB, and dash exceptions for the PDFs are recorded in CONTENT-INVENTORY.md. USF Health BRIDGE Clinic is a genuine xlSigma LLC engagement; "Founded 2011" is correct
+- The active-certification list in the Redesign Guardrails is out of date: FDOT-Certified Small Business is granted and the SAM.gov SDB self-certification is valid. The guardrail was not edited in this PR
+
+**Open items:**
+- Update the active-certification guardrail (separate change, needs Andres's approval)
+
 ### Session 21 - 2026-12-09 (Lean Six Sigma visibility, Wave 3)
 **Goal:** Expand /lean-six-sigma into a full explanation of xlSigma's approach to Lean Six Sigma and AI, built on Dr. Ken Feldman's book *Smarter Systems, Same Old Problems*, using the review draft Andres approved in Claude Chat (2026-12-07 to 2026-12-09) as the verbatim copy and layout spec. OB1 records start with "xlsigma.com /lean-six-sigma Wave 3" and "Dr. Ken Feldman's WRITTEN PERMISSION".
 
@@ -415,7 +433,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Make content bullet punctuation parallel across the site (PR B of the Wave 3 handoff), and clear the stale "not merged" notes in this log.
 
 **What was done:**
-- Branch `fix/bullet-punctuation` off `origin/main` (`48b6713`), in a separate worktree. PR to `main` (not merged)
+- Branch `fix/bullet-punctuation` off `origin/main` (`48b6713`), in a separate worktree. PR #67, squash-merged to `main` as `c650ef7` (live 2026-12-09)
 - Inventoried every `<li>` rendered inside `<main>` on all nine public routes (370 items) and classified them. Excluded: nav and footer links, tags, pills, chips and badges, diagram nodes, cards with a heading or term plus description, NAICS and contact details, quotes, link lists, and the one bullet list that forms a single sentence across items
 - Tally of the 184 in-scope content bullets: 130 without a terminal period, 37 with one, 17 ending in a question mark (left as is). Majority rule: no terminal period. 29 single-sentence bullets lost their final period (Capabilities 1, /lean-six-sigma 6, /semantic-to-action 13, Careers 9); CONTENT-INVENTORY.md updated in the same commit
 - 12 multi-sentence bullets were rewritten as one sentence each, with no final period, as Andres approved in chat on 2026-12-09: "Senior-only delivery teams ...: no juniors, no bench" (Home, Capabilities, Commercial), the Government "hits the ground running" line, the Determine and Authorize steps in both /semantic-to-action runtime examples, and the four Private AI items (label period became a colon). Final tally: 0 in-scope bullets end in a period
