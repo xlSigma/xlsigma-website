@@ -457,6 +457,20 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Below 768 px the header keeps its `px-4` padding; the handoff widened the container from 768 px only
 - The menu panel has a thin navy-rule border on its sides and bottom so it stays distinct over the navy heroes
 
+### Session 24 - 2026-12-09 (certification list, signature line ellipsis)
+**Goal:** Apply Andres's 2026-12-09 decisions (Claude Chat PM, CC_Handoff_Certification_List_2026-12-09.md): add the FDOT and SDB certifications, and set the signature line with an ellipsis.
+
+**What was done:**
+- Branch `feature/cert-list-and-signature-line` off `origin/main` (`edf253f`), two commits
+- Commit A (certifications): "FDOT-Certified SB" added to the footer tags (site-wide) and the Home credential tags. The Government Small Business Credits are now SDVOSB, VOSB, SDB ("Small Disadvantaged Business, SAM.gov self-certified"), FDOT ("Certified Small Business"), SAM.gov, in the unchanged `md:grid-cols-3` grid (three cards, then two). The Redesign Guardrails certification sentence was replaced, which resolves the Session 20 open item. HANDOFF.md business facts updated
+- Commit B (signature line): all four placements read "We don't start with the AI agent… We model the business the agent must understand." (single U+2026 ellipsis). The three pull quotes keep their layout. The /semantic-to-action hero renders each sentence as its own block line, white then gold, with a real space between them in the DOM so copied text and screen readers get one sentence pair
+- CONTENT-INVENTORY.md (Footer, Home, Government lists, four signature line entries, flags note, approved-edits list) and HANDOFF.md (signature line) updated in the same PR
+
+**Decisions made:**
+- The hero keeps each sentence on one line (`whitespace-nowrap`, `max-w-3xl` lifted) from `xl` (1280 px), not `lg` (1024 px) as the handoff first specified. At 1024 px the gold line is about 965 px wide in a 929 px column (44 px type), so it ran into the right padding off-center. It fits from about 1093 px. A custom 1100 px breakpoint was rejected because it leaves only about 7 px of margin over that fit point. Below `xl` each sentence starts its own line and may wrap within itself. Type size and padding are unchanged
+- SDB appears on the Government page only and is always labeled self-certified. FDOT DBE and FL OSD Veteran CBE stay pending (CBE shown as "(pending)", DBE not shown)
+- The Capabilities Statement PDFs are unchanged; Andres updates the Word masters at their next revision
+
 ---
 
 ## Pending / Future Work

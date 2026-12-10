@@ -362,9 +362,9 @@ export default function SemanticToActionPage() {
         <Headline level={1} size="display" className="mx-auto mb-8 max-w-4xl">
           Semantic-to-Action™
         </Headline>
-        <p className="mx-auto mb-8 max-w-3xl font-serif text-headline font-medium leading-tight text-balance text-(--fg)">
-          We don&apos;t start with the AI agent.{' '}
-          <span className="text-gold">We model the business the agent must understand.</span>
+        <p className="mx-auto mb-8 max-w-3xl font-serif text-headline font-medium leading-tight text-balance text-(--fg) xl:max-w-none">
+          <span className="block xl:whitespace-nowrap">We don&apos;t start with the AI agent…</span>{' '}
+          <span className="block text-gold xl:whitespace-nowrap">We model the business the agent must understand.</span>
         </p>
         <div className="mx-auto space-y-5 text-lead text-(--fg-muted)">
           <p className="mx-auto max-w-4xl">AI can only act effectively when it understands the organization around it.</p>

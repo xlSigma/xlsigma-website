@@ -326,7 +326,7 @@ export default function CapabilitiesPage() {
 
           <div className="mt-14 grid gap-8 lg:grid-cols-12 lg:gap-16">
             <PullQuote className="lg:col-span-7">
-              We don&apos;t start with the AI agent. We model the business the agent must understand.
+              We don&apos;t start with the AI agent… We model the business the agent must understand.
             </PullQuote>
             <p className="font-serif text-title italic text-gold lg:col-span-5 lg:self-end">
               Domain by domain. Process by process. Outcome by outcome.

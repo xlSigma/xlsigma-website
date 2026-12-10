@@ -63,7 +63,7 @@ export default function CommercialPage() {
                 modern AI and automation capability.
               </p>
               <PullQuote className="mt-10">
-                We don&apos;t start with the AI agent. We model the business the agent must understand.
+                We don&apos;t start with the AI agent… We model the business the agent must understand.
               </PullQuote>
             </div>
             <ul className="border-b border-(--rule) lg:col-span-7">

@@ -336,7 +336,7 @@ export default function HomePage() {
                 </p>
               </div>
               <PullQuote className="mt-10">
-                We don&apos;t start with the AI agent. We model the business the agent must understand.
+                We don&apos;t start with the AI agent… We model the business the agent must understand.
               </PullQuote>
             </div>
           </div>

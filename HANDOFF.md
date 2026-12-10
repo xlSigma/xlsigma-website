@@ -383,7 +383,7 @@ strategic positioning framework connecting all capabilities. It appears in four 
 3. Commercial (/commercial): the signature line as a pull quote.
 4. /semantic-to-action: the full explainer, whose hero also carries the signature line.
 
-Signature line: "We don't start with the AI agent. We model the business the agent must understand."
+Signature line: "We don't start with the AI agent… We model the business the agent must understand."
 It is deliberately not in the Home hero.
 
 SemanticToActionDiagram (app/components/SemanticToActionDiagram.tsx): server component, six stages in
