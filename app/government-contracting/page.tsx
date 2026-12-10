@@ -110,8 +110,10 @@ const NAICS = [
 
 const CREDITS = [
   { label: 'SDVOSB',  sub: 'Service-Disabled Veteran-Owned' },
-  { label: 'VOSB',    sub: 'Veteran-Owned Small Business'   },
-  { label: 'SAM.gov', sub: 'Active Registration'            },
+  { label: 'VOSB',    sub: 'Veteran-Owned Small Business' },
+  { label: 'SDB',     sub: 'Small Disadvantaged Business, SAM.gov self-certified' },
+  { label: 'FDOT',    sub: 'Certified Small Business' },
+  { label: 'SAM.gov', sub: 'Active Registration' },
 ];
 
 export default function GovernmentContractingPage() {

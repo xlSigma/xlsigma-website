@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can"), site-wide bullet punctuation (2026-12-09: content bullets take no terminal period, by majority; 29 single-sentence bullets on Capabilities, /lean-six-sigma, /semantic-to-action, and Careers lost their final period; 12 multi-sentence bullets on Home, Capabilities, Commercial, Government, /semantic-to-action, and Private AI were rewritten as one sentence each, as Andres approved), header Capabilities menu (2026-12-09: the header has six top-level items, and the four offering pages are grouped under a Capabilities menu with the new labels "Capabilities Overview" and "Lean Six Sigma for the AI Era"; the footer is unchanged).
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can"), site-wide bullet punctuation (2026-12-09: content bullets take no terminal period, by majority; 29 single-sentence bullets on Capabilities, /lean-six-sigma, /semantic-to-action, and Careers lost their final period; 12 multi-sentence bullets on Home, Capabilities, Commercial, Government, /semantic-to-action, and Private AI were rewritten as one sentence each, as Andres approved), header Capabilities menu (2026-12-09: the header has six top-level items, and the four offering pages are grouped under a Capabilities menu with the new labels "Capabilities Overview" and "Lean Six Sigma for the AI Era"; the footer is unchanged), certification list (2026-12-09: FDOT-Certified Small Business added to Footer, Home, and Government; SAM.gov SDB self-certification added to Government only), signature line (2026-12-09: ellipsis after "agent" in all four placements; /semantic-to-action hero set as one line per sentence from 1280 px).
 
 ---
 
@@ -64,6 +64,7 @@ xlSigma LLC
 Senior-level consulting and technology services for commercial and government clients.
 - SDVOSB
 - Veteran-Owned SB
+- FDOT-Certified SB
 - FL OSD Veteran CBE (pending)
 -
 ## Navigation
@@ -156,7 +157,7 @@ Our Transformation Architecture
 ## From Enterprise Meaning to Intelligent Action
 AI can access enterprise information without truly understanding how the business works. xlSigma's Semantic-to-Action™ Architecture connects enterprise systems and knowledge to a shared Semantic Foundation, then adds the processes, policies, roles, decision authority, and controls AI needs to operate effectively.
 The result is a governed business architecture that allows AI to move beyond isolated tools and begin reasoning across operations and acting within defined boundaries.
-We don't start with the AI agent. We model the business the agent must understand.
+We don't start with the AI agent… We model the business the agent must understand.
 - Systems & Knowledge
 - Semantic Foundation
 - Process & Policy
@@ -173,6 +174,7 @@ Large firms send senior partners to sell, then deliver with junior staff. xlSigm
 - Strategy Deployment, Process Improvement, Data Analytics, KPI Dashboards
 - Leadership: Lean Six Sigma Master Black Belts with Fortune 500 track record / Professional experience across PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank, and Federal Government agencies (second sentence on its own row, same list item)
 - SDVOSB
+- FDOT-Certified SB
 - FL OSD Veteran CBE (pending)
 -
 ## Federal Prime Contractor?
@@ -232,7 +234,7 @@ Agents / Orchestration / RPA
 ### Business Outcomes
 Speed / Adaptability / Control
 Business Outcomes, formally Outcomes & Measurement in our reference architecture, is where results are measured and fed back so each use case can build on the last. Context Services deliver the context AI needs, at the moment it acts.
-We don't start with the AI agent. We model the business the agent must understand.
+We don't start with the AI agent… We model the business the agent must understand.
 Domain by domain. Process by process. Outcome by outcome.
 Private AI {{→ /private-ai}}
 - 01
@@ -297,7 +299,7 @@ Meta description: xlSigma Semantic-to-Action™ connects enterprise knowledge, p
 [image alt: xlSigma medallion]
 xlSigma
 # Semantic-to-Action™
-We don't start with the AI agent. We model the business the agent must understand.
+We don't start with the AI agent… We model the business the agent must understand.
 AI can only act effectively when it understands the organization around it.
 Semantic-to-Action™ is xlSigma's approach for connecting enterprise knowledge, business processes, policies, decision authority, and AI-enabled automation into a coherent operating architecture.
 The goal is not simply better AI.
@@ -928,7 +930,7 @@ xlSigma partners with private-sector organizations to redesign processes, deploy
 Why Commercial Clients Choose xlSigma
 ## Practitioner-Led Transformation
 We bring the same senior-level rigor used across Fortune 500 engagements to organizations of any size, pairing Lean Six Sigma discipline with modern AI and automation capability.
-We don't start with the AI agent. We model the business the agent must understand.
+We don't start with the AI agent… We model the business the agent must understand.
 - Senior-only delivery teams with Fortune 500 depth: no juniors, no bench
 - Lean Six Sigma-led business process redesign that drives measurable cycle-time and cost results
 - AI, agents, and intelligent automation deployed on real operational workflows
@@ -967,6 +969,12 @@ Service-Disabled Veteran-Owned
 -
 VOSB
 Veteran-Owned Small Business
+-
+SDB
+Small Disadvantaged Business, SAM.gov self-certified
+-
+FDOT
+Certified Small Business
 -
 SAM.gov
 Active Registration
@@ -1182,7 +1190,7 @@ Approved by Andres on 2026-12-09, where the PDFs differ from site copy rules:
 
 These conflict with, or sit near, the project constraints. Nothing here was edited.
 
-1. The signature line "We don't start with the AI agent. We model the business the agent must understand." appears on Home (teaser), Capabilities, Commercial, and the `/semantic-to-action` hero. This is approved.
+1. The signature line "We don't start with the AI agent… We model the business the agent must understand." appears on Home (teaser), Capabilities, Commercial, and the `/semantic-to-action` hero. This is approved.
 
 ## Resolved
 

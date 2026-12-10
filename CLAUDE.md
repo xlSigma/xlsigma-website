@@ -25,7 +25,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - **Source of truth is the TSX files.** The old generator scripts (`xlsigma-files.ps1` and friends) were removed; they are in git history only. Do not restore or run them. HANDOFF.md is edited directly.
 - **Copy freeze.** `CONTENT-INVENTORY.md` is the verbatim copy checkpoint for every page. No new text, no rewrites, no new sections unless the user asks. Report copy that does not fit a layout; do not edit it. When an approved copy change is made, update the inventory in the same commit.
 - **Git.** Push only when the user asks in chat. Never merge into or push to `main` without explicit approval. Do not delete files without asking.
-- **Business facts.** Never reference MBE or minority-owned status. Active certifications only: SDVOSB, Veteran-Owned SB, Florida OSD Veteran CBE (pending). SAM.gov registration appears only on the Government page. NAICS codes: 541511, 541512, 541611, 541614, 541618 only (541512 re-added 2026-10-02 at Andres's direction); flag any other code, do not silently fix. Company history references: PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank (IBM re-added and PwC, Xerox, TD Bank added 2026-10-27 at Andres's direction).
+- **Business facts.** Never reference MBE or minority-owned status. Active certifications only: SDVOSB, Veteran-Owned SB, FDOT-Certified Small Business (tag form "FDOT-Certified SB"), and the SAM.gov Small Disadvantaged Business (SDB) self-certification, which appears only on the Government page and is always labeled self-certified; Florida OSD Veteran CBE (pending). FDOT DBE is pending and must not appear until granted. SAM.gov registration appears only on the Government page. NAICS codes: 541511, 541512, 541611, 541614, 541618 only (541512 re-added 2026-10-02 at Andres's direction); flag any other code, do not silently fix. Company history references: PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank (IBM re-added and PwC, Xerox, TD Bank added 2026-10-27 at Andres's direction).
 - **Contact facts.** Phone (813) 539-8229 ("Call or text"). Mailing address: 4522 W Village Dr, Unit #1563, Tampa, FL 33624. Update every place if these change (footer, contact page, HANDOFF.md).
 - **No pricing on the website.** Pricing is never published. No prices, rates, fees, price ranges, "starting at" figures, or rate-card details in site copy, metadata, or `CONTENT-INVENTORY.md`, for any offering.
 - **Preserve recent copy.** "Department of War" and "Public Health" labels; the Semantic-to-Action signature line placements (homepage teaser, Capabilities under the diagram, Commercial pull quote, and the Semantic-to-Action page hero; not in the homepage hero); lint and typo fixes. Write the trademark as Semantic-to-Action™.
@@ -407,7 +407,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - The active-certification list in the Redesign Guardrails is out of date: FDOT-Certified Small Business is granted and the SAM.gov SDB self-certification is valid. The guardrail was not edited in this PR
 
 **Open items:**
-- Update the active-certification guardrail (separate change, needs Andres's approval)
+- Resolved in Session 24: the active-certification guardrail now lists FDOT-Certified Small Business and the SAM.gov SDB self-certification (Government page only)
 
 ### Session 21 - 2026-12-09 (Lean Six Sigma visibility, Wave 3)
 **Goal:** Expand /lean-six-sigma into a full explanation of xlSigma's approach to Lean Six Sigma and AI, built on Dr. Ken Feldman's book *Smarter Systems, Same Old Problems*, using the review draft Andres approved in Claude Chat (2026-12-07 to 2026-12-09) as the verbatim copy and layout spec. OB1 records start with "xlsigma.com /lean-six-sigma Wave 3" and "Dr. Ken Feldman's WRITTEN PERMISSION".
@@ -456,6 +456,20 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Decisions made:**
 - Below 768 px the header keeps its `px-4` padding; the handoff widened the container from 768 px only
 - The menu panel has a thin navy-rule border on its sides and bottom so it stays distinct over the navy heroes
+
+### Session 24 - 2026-12-09 (certification list, signature line ellipsis)
+**Goal:** Apply Andres's 2026-12-09 decisions (Claude Chat PM, CC_Handoff_Certification_List_2026-12-09.md): add the FDOT and SDB certifications, and set the signature line with an ellipsis.
+
+**What was done:**
+- Branch `feature/cert-list-and-signature-line` off `origin/main` (`edf253f`), two commits
+- Commit A (certifications): "FDOT-Certified SB" added to the footer tags (site-wide) and the Home credential tags. The Government Small Business Credits are now SDVOSB, VOSB, SDB ("Small Disadvantaged Business, SAM.gov self-certified"), FDOT ("Certified Small Business"), SAM.gov, in the unchanged `md:grid-cols-3` grid (three cards, then two). The Redesign Guardrails certification sentence was replaced, which resolves the Session 20 open item. HANDOFF.md business facts updated
+- Commit B (signature line): all four placements read "We don't start with the AI agent… We model the business the agent must understand." (single U+2026 ellipsis). The three pull quotes keep their layout. The /semantic-to-action hero renders each sentence as its own block line, white then gold, with a real space between them in the DOM so copied text and screen readers get one sentence pair
+- CONTENT-INVENTORY.md (Footer, Home, Government lists, four signature line entries, flags note, approved-edits list) and HANDOFF.md (signature line) updated in the same PR
+
+**Decisions made:**
+- The hero keeps each sentence on one line (`whitespace-nowrap`, `max-w-3xl` lifted) from `xl` (1280 px), not `lg` (1024 px) as the handoff first specified. At 1024 px the gold line is about 965 px wide in a 929 px column (44 px type), so it ran into the right padding off-center. It fits from about 1093 px. A custom 1100 px breakpoint was rejected because it leaves only about 7 px of margin over that fit point. Below `xl` each sentence starts its own line and may wrap within itself. Type size and padding are unchanged
+- SDB appears on the Government page only and is always labeled self-certified. FDOT DBE and FL OSD Veteran CBE stay pending (CBE shown as "(pending)", DBE not shown)
+- The Capabilities Statement PDFs are unchanged; Andres updates the Word masters at their next revision
 
 ---
 

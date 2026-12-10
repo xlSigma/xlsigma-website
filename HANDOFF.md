@@ -346,7 +346,7 @@ Location: Tampa, FL
 Mailing address: 4522 W Village Dr, Unit #1563, Tampa, FL 33624 (shown on /contact)
 Phone: (813) 539-8229 (call or text)
 Email: info@xlsigma.com
-Certifications: SDVOSB, Veteran-Owned Small Business, Florida OSD Veteran CBE (pending)
+Certifications: SDVOSB, Veteran-Owned Small Business, FDOT-Certified Small Business, SAM.gov SDB self-certification (Government page only), Florida OSD Veteran CBE (pending)
 Registration: SAM.gov (shown on the Government page only)
 NAICS codes: 541511 | 541512 | 541611 | 541614 | 541618
 Company history references: Accenture, GE, Emerson
@@ -383,7 +383,7 @@ strategic positioning framework connecting all capabilities. It appears in four 
 3. Commercial (/commercial): the signature line as a pull quote.
 4. /semantic-to-action: the full explainer, whose hero also carries the signature line.
 
-Signature line: "We don't start with the AI agent. We model the business the agent must understand."
+Signature line: "We don't start with the AI agent… We model the business the agent must understand."
 It is deliberately not in the Home hero.
 
 SemanticToActionDiagram (app/components/SemanticToActionDiagram.tsx): server component, six stages in
