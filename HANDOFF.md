@@ -77,6 +77,12 @@ A Claude Code preview config lives in `.claude/launch.json` (port 3001). It is n
 Unlisted static page (not a Next.js route):
 - /case-studies/wealth-integration-assessment - served from `public/case-studies/wealth-integration-assessment.html` through a rewrite in `next.config.ts` (no `.html` in the link). A self-contained page with inline CSS and JS, Google Fonts (Bodoni Moda, IBM Plex Sans, IBM Plex Mono), and its own light/dark themes. It has no navbar or footer, a small "xlsigma.com" link back to `/`, `noindex, nofollow`, and is not in `PUBLIC_PATHS` or the sitemap. robots.txt does not mention it. `next.config.ts` sets no Content-Security-Policy, so the Google Fonts hosts need no allowlist. To edit it, change the HTML file directly; copy is frozen (see CONTENT-INVENTORY.md).
 
+Unlisted static files (Capabilities Statements, added 2026-12-09):
+- https://www.xlsigma.com/docs/xlsigma-capabilities-statement.pdf - Commercial Capabilities Statement (2 pages), `public/docs/xlsigma-capabilities-statement.pdf`
+- https://www.xlsigma.com/docs/xlsigma-federal-capabilities-statement.pdf - Federal Capabilities Statement (1 page), `public/docs/xlsigma-federal-capabilities-statement.pdf`
+
+They are public links for outreach tools (for example Reachium brand profile "Resources"). Not linked from the navbar, footer, or any page, and not in `PUBLIC_PATHS` or the sitemap; no rewrite is needed (Next serves `public/` as is). Keep these exact URLs: for a revision, replace the file in place under the same name, never add a dated name. The Word masters and exported PDFs live in the OneDrive xlCapabilities folder (`xlSigma_Commercial_Capabilities_Statement_YYMMDD` and `xlSigma_Federal_Capabilities_Statement_YYMMDD`); publish the PDF Andres exports and approves, never edit, re-tag, compress, or re-export it in the repo. First published from the 261209 exports.
+
 Shared components (app/components/):
 - NavBar.tsx                  - Sticky navy header, desktop links and mobile menu (client component). Eight links; both menus mark the current page with aria-current and gold text. From 768 to 1023 px the desktop links use 13 px text and tighter gaps so all eight fit
 - Footer.tsx                  - Navy footer: brand, certifications, navigation, contact, NAICS
