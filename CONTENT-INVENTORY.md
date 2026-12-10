@@ -2,7 +2,7 @@
 
 Copy-freeze checkpoint for the `redesign` branch. Text is extracted from the rendered HTML of each route refreshed after the redesign of every page and the addition of `/semantic-to-action` (commit bec1b51 plus later edits), in document order. `{{→ href}}` marks link targets; `[image alt: ...]` marks images; `[placeholder: ...]` marks form placeholders. Headings use `#` levels as rendered. Bullet and chip glyphs are shown as rendered.
 
-Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can"), site-wide bullet punctuation (2026-12-09: content bullets take no terminal period, by majority; 29 single-sentence bullets on Capabilities, /lean-six-sigma, /semantic-to-action, and Careers lost their final period; multi-sentence bullets are unchanged pending review).
+Any visible copy change after this point must be an intentional, approved edit. The redesign changes presentation only. The original freeze at commit 567500c is in git history (`git show 43ba77d:CONTENT-INVENTORY.md`). Approved copy edits since then: Who We Are headline (periods removed), Home hero services as a bullet list, Government hero pills removed, Contact (phone, "Call or text:", mailing address, NAICS and certifications removed), Footer (phone, "Call or text:"), Lean Six Sigma visibility Wave 0 + Wave 1 (2026-11-30: Home "What the Research Says" quote cards and "Our Approach" two-path section, Capabilities "AI Opportunity & Value Assessment" section, /semantic-to-action engagement card 01 renamed to "AI Opportunity & Value Assessment", Commercial meta description and intro "reengineer processes" changed to "redesign processes", Contact ?topic=ai-assessment prefill and "AI Assessment | " subject prefix), Lean Six Sigma visibility Wave 2 (2026-12-07: new /lean-six-sigma page, Capabilities Lean Six Sigma row link, Footer "Lean Six Sigma" link, Government past-performance section relabeled as leadership experience), Lean Six Sigma visibility Wave 3 (2026-12-09: /lean-six-sigma expanded with six new or expanded sections, the Semantic-to-Action™ line in Where AI Fits, and the Our Foundation section; the book subtitle is now "What AI Can't Do - and What Only You Can"), site-wide bullet punctuation (2026-12-09: content bullets take no terminal period, by majority; 29 single-sentence bullets on Capabilities, /lean-six-sigma, /semantic-to-action, and Careers lost their final period; 12 multi-sentence bullets on Home, Capabilities, Commercial, Government, /semantic-to-action, and Private AI were rewritten as one sentence each, as Andres approved).
 
 ---
 
@@ -159,7 +159,7 @@ Explore the Semantic-to-Action™ Architecture {{→ /semantic-to-action}}
 Why xlSigma
 ## The Engagement Model Makes the Difference
 Large firms send senior partners to sell, then deliver with junior staff. xlSigma operates differently. We deliver with senior-level consultants with Principal oversight from day one through final handoff.
-- Senior-only delivery teams on every engagement. No juniors, no bench
+- Senior-only delivery teams on every engagement: no juniors, no bench
 - Intelligent Workflow Automation
 - Full-stack delivery: strategy, design, build, implement, and training
 - Strategy Deployment, Process Improvement, Data Analytics, KPI Dashboards
@@ -260,7 +260,7 @@ Agile project delivery that keeps engagements on schedule, combined with structu
 Differentiators
 ## What Sets xlSigma Apart
 These are not marketing claims. They are structural advantages built into how xlSigma operates.
-- Senior-only delivery teams on every engagement. No juniors, no bench
+- Senior-only delivery teams on every engagement: no juniors, no bench
 - Lean Six Sigma Master Black Belt (rare at small-business scale)
 - Full-stack delivery: strategy, design, build, implement, and train
 - AI transformation grounded in operational excellence
@@ -468,8 +468,8 @@ A customer requests a $475 refund.
 1. Resolve: identifies the customer and the order across systems
 2. Retrieve: pulls the transaction, contract terms, current refund policy, and evidence
 3. Interpret: determines the applicable policy version, jurisdiction, and authoritative sources
-4. Determine: evaluates the refund rule against the facts. The eligibility conditions are met.
-5. Authorize: illustrative limits are AI agent up to $50, service representative up to $100, supervisor up to $1,000. A $475 refund requires human approval.
+4. Determine: evaluates the refund rule against the facts and finds the eligibility conditions met
+5. Authorize: with illustrative limits of $50 for the AI agent, $100 for a service representative, and $1,000 for a supervisor, a $475 refund requires human approval
 6. Deliver: returns the context package to the AI agent
 Result
 The agent recognizes the amount exceeds its authority, prepares the evidence, and routes the request to a supervisor. Independently, the refund workflow verifies the approver's authority and blocks any refund above the approver's limit. After approval, the workflow issues the refund, notifies the customer, records the transaction, and measures the outcome.
@@ -478,8 +478,8 @@ An applicant requests a 60-day extension on a filing deadline.
 1. Resolve: identifies the applicant and the case across records and case management systems
 2. Retrieve: pulls the case file, governing regulation, current extension policy, and documentation
 3. Interpret: determines the applicable policy version, program context, and authoritative sources
-4. Determine: evaluates the extension rule against the facts. The qualifying conditions are met.
-5. Authorize: illustrative limits are analyst up to 30 days, supervisor up to 90 days. A 60-day extension requires supervisor approval.
+4. Determine: evaluates the extension rule against the facts and finds the qualifying conditions met
+5. Authorize: with illustrative limits of 30 days for an analyst and 90 days for a supervisor, a 60-day extension requires supervisor approval
 6. Deliver: returns the context package to the AI agent
 Result
 The agent assembles the case summary and routes the request to a supervisor. Independently, the case workflow verifies the approver's authority and blocks any extension beyond the approver's limit. After approval, the workflow records the determination, notifies the applicant, and measures timeliness and compliance.
@@ -897,10 +897,10 @@ Deploy with qualified specialists, connect governed knowledge sources, redesign 
 Run quality evaluations, operational and benefits reviews, and controlled changes after go-live, coordinated with the named operations owner.
 ## Traceable answers. Enforced access. Owned operations.
 Private deployment alone doesn't make AI trustworthy. We design for what has to hold up in daily use:
-- Source traceability. Answers cite the authoritative source and current version.
-- Access enforcement. People see only what their permissions allow, and access controls are tested before go-live.
-- Honest limits. When evidence is missing or conflicting, the system says so or escalates instead of guessing.
-- Complete data flows. The boundary covers logging, backups, connectors, administration and support, not only where the model runs.
+- Source traceability: answers cite the authoritative source and current version
+- Access enforcement: people see only what their permissions allow, and access controls are tested before go-live
+- Honest limits: when evidence is missing or conflicting, the system says so or escalates instead of guessing
+- Complete data flows: the boundary covers logging, backups, connectors, administration and support, not only where the model runs
 ## We own the outcome. Specialists deliver the platform.
 xlSigma leads the business outcome, functional design, integration coordination, adoption and benefits realization. Qualified specialists deliver infrastructure, AI engineering and security work within scopes you can see. You keep ownership of your data, access decisions and acceptance. Day-to-day operation is assigned to a named owner before go-live, whether that's your IT team, a platform provider or a specialist partner.
 ## Have knowledge that can't leave your environment?
@@ -921,7 +921,7 @@ Why Commercial Clients Choose xlSigma
 ## Practitioner-Led Transformation
 We bring the same senior-level rigor used across Fortune 500 engagements to organizations of any size, pairing Lean Six Sigma discipline with modern AI and automation capability.
 We don't start with the AI agent. We model the business the agent must understand.
-- Senior-only delivery teams with Fortune 500 depth. No juniors, no bench
+- Senior-only delivery teams with Fortune 500 depth: no juniors, no bench
 - Lean Six Sigma-led business process redesign that drives measurable cycle-time and cost results
 - AI, agents, and intelligent automation deployed on real operational workflows
 - Enterprise knowledge and semantic transformation that makes systems and data AI-ready
@@ -966,7 +966,7 @@ Value to Prime Contractors
 ## Why Primes Choose xlSigma
 We understand the prime-sub relationship. xlSigma integrates seamlessly into your delivery model, providing certified small-business credits, senior technical talent, and zero ramp-up time.
 - Satisfies SDVOSB small-business participation goals
-- Delivers senior-level execution with no ramp-up... Hit the ground running
+- Delivers senior-level execution that hits the ground running with no ramp-up
 - Fills capability gaps in operations excellence, process improvement, automation, and analytics
 - Augments proposal teams with differentiated technical content
 - Scales engagement size to fit subcontract scope and timeline

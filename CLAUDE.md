@@ -418,11 +418,11 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Branch `fix/bullet-punctuation` off `origin/main` (`48b6713`), in a separate worktree. PR to `main` (not merged)
 - Inventoried every `<li>` rendered inside `<main>` on all nine public routes (370 items) and classified them. Excluded: nav and footer links, tags, pills, chips and badges, diagram nodes, cards with a heading or term plus description, NAICS and contact details, quotes, link lists, and the one bullet list that forms a single sentence across items
 - Tally of the 184 in-scope content bullets: 130 without a terminal period, 37 with one, 17 ending in a question mark (left as is). Majority rule: no terminal period. 29 single-sentence bullets lost their final period (Capabilities 1, /lean-six-sigma 6, /semantic-to-action 13, Careers 9); CONTENT-INVENTORY.md updated in the same commit
-- 12 multi-sentence bullets were not edited and are listed in the PR with proposed one-sentence rewrites for Andres
+- 12 multi-sentence bullets were rewritten as one sentence each, with no final period, as Andres approved in chat on 2026-12-09: "Senior-only delivery teams ...: no juniors, no bench" (Home, Capabilities, Commercial), the Government "hits the ground running" line, the Determine and Authorize steps in both /semantic-to-action runtime examples, and the four Private AI items (label period became a colon). Final tally: 0 in-scope bullets end in a period
 - Sessions 15 and 21 now record their merges (PR #58 as `7eeb413`, PR #66 as `48b6713`)
 
 **Decisions made:**
-- The majority depends on counting short label lists (mostly on /semantic-to-action). Counting only sentence-like bullets gives 29 without a period and 37 with one, which would flip the rule. The PR states both counts so Andres can choose
+- The majority depends on counting short label lists (mostly on /semantic-to-action). Counting only sentence-like bullets gives 29 without a period and 37 with one, which would flip the rule. Andres chose to keep the no-period rule, counting all content bullets
 
 ---
 

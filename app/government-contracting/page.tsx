@@ -19,7 +19,7 @@ export const metadata: Metadata = pageMetadata({
 
 const VALUE_PROPS = [
   'Satisfies SDVOSB small-business participation goals',
-  'Delivers senior-level execution with no ramp-up... Hit the ground running',
+  'Delivers senior-level execution that hits the ground running with no ramp-up',
   'Fills capability gaps in operations excellence, process improvement, automation, and analytics',
   'Augments proposal teams with differentiated technical content',
   'Scales engagement size to fit subcontract scope and timeline',
