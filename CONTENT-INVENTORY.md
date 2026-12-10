@@ -96,7 +96,7 @@ Meta description: xlSigma helps commercial and government organizations improve 
 - Operationalizing AI
 - AI & Intelligent Automation
 - Enterprise Knowledge Transformation
-- Business Process Redesign
+- Process Redesign & Optimization
 - Lean Six Sigma
 - Advanced Analytics
 Backed by Fortune 500 experience in transformation and operational excellence
@@ -1205,3 +1205,4 @@ These conflict with, or sit near, the project constraints. Nothing here was edit
 - 2026-11-23, Government grammar pass (approved by Andres): "(retrograde), with Calibre Systems Inc."; no period after "4x"; "x4" became "4x"; "draw-down" became "drawdown"; "raw data" lowercase; "the Afghanistan theater" (ARCENT); "A risk-mitigation imperative in case Pakistan closed access to the sea."; "Designed a stochastic multi-node network-flow optimizer"; duplicate "(with Calibre Systems)" removed; "the referral process for BRIDGE Clinic operations"; Public Health card period removed; "no ramp-up... Hit the ground running".
 - Hardcoded `#B8820A` in the careers email template replaced with `#8A6A1F`.
 - Stale contact-form checkbox section removed from `HANDOFF.md`.
+- 2026-12-10, Home hero service list (approved by Andres): "Business Process Redesign" became "Process Redesign & Optimization". Six bullets, order unchanged; the Government project tags keep "Business Process Redesign".

@@ -75,7 +75,7 @@ const SERVICE_LINES = [
   'Operationalizing AI',
   'AI & Intelligent Automation',
   'Enterprise Knowledge Transformation',
-  'Business Process Redesign',
+  'Process Redesign & Optimization',
   'Lean Six Sigma',
   'Advanced Analytics',
 ];
