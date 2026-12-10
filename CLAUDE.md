@@ -395,7 +395,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Give both Capabilities Statements permanent public URLs for LinkedIn outreach in Reachium, whose brand profile "Resources" field accepts links only.
 
 **What was done:**
-- Branch `feature/capabilities-statement-pdfs`, PR to `main` (not merged)
+- Branch `feature/capabilities-statement-pdfs`, PR #65, rebased onto `c650ef7` and squash-merged to `main` as `fbfd256` (live 2026-12-09)
 - `public/docs/xlsigma-capabilities-statement.pdf` (commercial, from `xlSigma_Commercial_Capabilities_Statement_261209.pdf`) and `public/docs/xlsigma-federal-capabilities-statement.pdf` (federal, from `xlSigma_Federal_Capabilities_Statement_261209.pdf`), copied byte for byte (SHA256 matched). Not linked from any page, not in the sitemap
 - Checked before publishing (report only, no PDF edits): page counts, tagging, document title and language, text extraction of the contact, UEI, CAGE, NAICS, and section headings, hidden metadata, dashes, "Capability Statement", stale entry-point names, principal-led wording, and past-result framing. The October commercial and November federal PDFs failed; Andres re-exported both from Word as 261209, tagged, with document titles and EN-US language
 - HANDOFF.md (Pages & Routes) and CONTENT-INVENTORY.md list both files and URLs
@@ -441,6 +441,21 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 
 **Decisions made:**
 - The majority depends on counting short label lists (mostly on /semantic-to-action). Counting only sentence-like bullets gives 29 without a period and 37 with one, which would flip the rule. Andres chose to keep the no-period rule, counting all content bullets
+
+### Session 23 - 2026-12-09 (header Capabilities menu, centered links)
+**Goal:** Group the four offering pages under a Capabilities menu in the header and center the links over the page body, as Andres approved in Claude Chat on 2026-12-09 (CC_Handoff_Header_Capabilities_Menu_2026-12-09.md).
+
+**What was done:**
+- Branch `feature/header-capabilities-menu` off `origin/main` (`fbfd256`), after PR #65 merged
+- `app/components/NavBar.tsx`: the header now has 6 top-level items (Home | Capabilities | Commercial | Government | Careers | Contact) plus a 4-item Capabilities menu (Capabilities Overview, Lean Six Sigma for the AI Era, Semantic-to-Action™, Private AI). /lean-six-sigma is in the header for the first time. The footer keeps its 9 links, unchanged
+- From 768 px the header uses the body container (`max-w-content`, `md:px-10`) and a `1fr auto 1fr` grid, so the wordmark lines up with the body text and the link row is centered on the page. Type sizes, colors, pipes, active style, and sticky behavior are unchanged
+- The menu trigger is a real button (`aria-expanded`, `aria-controls`, chevron hidden from assistive technology) that opens on click, tap, Enter, or Space, never on hover. Escape closes it and returns focus to the button; a click outside, a route change, or tabbing past the last link closes it. The trigger takes the active style on any of the four pages, and the current page link carries `aria-current="page"`
+- Below 768 px: the hamburger has `aria-expanded` and the label "Open menu" or "Close menu"; Capabilities is an expandable group, expanded when the current page is one of its links; tapping a link closes the menu
+- CONTENT-INVENTORY.md (header labels and order, the /lean-six-sigma nav note) and HANDOFF.md (NavBar description, routes table) updated in the same PR
+
+**Decisions made:**
+- Below 768 px the header keeps its `px-4` padding; the handoff widened the container from 768 px only
+- The menu panel has a thin navy-rule border on its sides and bottom so it stays distinct over the navy heroes
 
 ---
 
