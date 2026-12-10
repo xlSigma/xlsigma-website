@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Section from '../components/ui/Section';
 import ContentContainer from '../components/ui/ContentContainer';
@@ -25,11 +26,25 @@ const VALUE_PROPS = [
   'Full-stack delivery: strategy, design, build, implementation, and training',
 ];
 
-const INDUSTRIES = [
+type Industry = {
+  label: string;
+  sub: string;
+  /** Optional page link, rendered under the subtitle. */
+  link?: { label: string; href: string };
+};
+
+const INDUSTRIES: Industry[] = [
   { label: 'Financial Services', sub: 'Banking, KYC, regulatory operations' },
   { label: 'Healthcare',         sub: 'Clinical & administrative workflows' },
-  { label: 'Manufacturing',      sub: 'Operations & supply chain'           },
+  {
+    label: 'Manufacturing',
+    sub: 'Plant operations, quality & supply chain',
+    link: { label: 'Manufacturing at xlSigma', href: '/commercial/manufacturing' },
+  },
 ];
+
+const TEXT_LINK =
+  'font-semibold text-(--fg) underline decoration-(--accent) underline-offset-4 hover:decoration-2';
 
 export default function CommercialPage() {
   return (
@@ -86,10 +101,17 @@ export default function CommercialPage() {
             <Headline id="industries" level={2} size="xl">Industries We Serve</Headline>
           </div>
           <ul className="grid gap-x-10 gap-y-8 md:grid-cols-3">
-            {INDUSTRIES.map(({ label, sub }) => (
+            {INDUSTRIES.map(({ label, sub, link }) => (
               <li key={label} className="border-t border-gold pt-6">
                 <h3 className="font-serif text-title font-medium text-(--fg)">{label}</h3>
                 <p className="mt-2 text-base leading-relaxed text-(--fg-muted)">{sub}</p>
+                {link && (
+                  <p className="mt-4">
+                    <Link href={link.href} className={`inline-flex items-center gap-2 ${TEXT_LINK}`}>
+                      {link.label} <ArrowRight size={16} aria-hidden="true" />
+                    </Link>
+                  </p>
+                )}
               </li>
             ))}
           </ul>

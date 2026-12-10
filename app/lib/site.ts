@@ -22,6 +22,7 @@ export const PUBLIC_PATHS = [
   '/semantic-to-action',
   '/private-ai',
   '/commercial',
+  '/commercial/manufacturing',
   '/government-contracting',
   '/careers',
   '/contact',
