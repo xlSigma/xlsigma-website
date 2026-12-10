@@ -475,7 +475,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Rename the fourth Home hero service line, as Andres approved in Claude Chat on 2026-12-10 (CC_Handoff_Home_Hero_Process_Bullet_2026-12-10.md).
 
 **What was done:**
-- Branch `copy/home-hero-process-bullet` off `origin/main` (`3f04b81`), PR #PRNUM
+- Branch `copy/home-hero-process-bullet` off `origin/main` (`3f04b81`), PR #70
 - `SERVICE_LINES` in `app/page.tsx`: "Business Process Redesign" became "Process Redesign & Optimization". Six bullets, order, headline, and the "Backed by Fortune 500 experience..." line are unchanged
 - CONTENT-INVENTORY.md Home hero list and Resolved list updated in the same PR
 - Visual check (emulated): one line at 390 px (no horizontal overflow) and 768 px; two lines from 1024 px to about 1059 px; one line from about 1060 px, including 1280 px. The unchanged "Enterprise Knowledge Transformation" bullet already wraps up to about 1100 px. Type size and layout were not changed
