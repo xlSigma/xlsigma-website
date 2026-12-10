@@ -484,6 +484,22 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Manufacturing stays off the hero (shared pages stay sector-neutral, six bullets, one line each); it remains in the Commercial Industries row
 - The Government project tags keep "Business Process Redesign"
 
+### Session 26 - 2026-12-10 (Manufacturing page and Commercial card)
+**Goal:** Add the Commercial sub-page for manufacturing prospects and link it from the Commercial Manufacturing card, as Andres approved in Claude Chat on 2026-12-10 (CC_Handoff_Manufacturing_Page_2026-12-10.md).
+
+**What was done:**
+- Branch `feature/manufacturing-page` off `origin/main` (`d4ff848`), PR #71
+- New `app/commercial/manufacturing/page.tsx`: MedallionHero plus six sections (The Challenge, Where We Focus, What We Improve, How We Engage, Leadership Experience, closing CTA), copy verbatim. Tones: paper, white, paper, navy, white, navy. Focus cards follow the Commercial Industries card style (`md:grid-cols-2 xl:grid-cols-4`); the Leadership Experience figure pair follows /lean-six-sigma (stacked, `whitespace-nowrap`, `aria-hidden`, sr-only sentence)
+- `app/commercial/page.tsx`: Manufacturing card subtitle "Plant operations, quality & supply chain" and an optional `link` field on INDUSTRIES, rendered only for Manufacturing ("Manufacturing at xlSigma", arrow `aria-hidden`). Commercial metadata unchanged
+- `/commercial/manufacturing` added to `PUBLIC_PATHS` after `/commercial`; metadata through `pageMetadata()`
+- CONTENT-INVENTORY.md (Commercial card, new Manufacturing section, Resolved entry) and HANDOFF.md (routes table) updated in the same PR
+- Visual check (emulated, production build): 390, 768, 1024, 1280 px on both pages, no horizontal overflow, no console errors; each figure stays on one line; keyboard Tab shows the focus outline on the card link; sitemap lists the new route
+
+**Decisions made:**
+- Target segments: industrial automation and controls; HVAC, refrigeration and building technology; data center power and cooling; aerospace and defense manufacturing. Army depots and arsenals stay on the Government page
+- No header or footer link for now; the page is reached from the Commercial card and the sitemap
+- Alco Controls and Liebert (Emerson divisions) are named only in the Manufacturing Leadership Experience section, with the "Not an xlSigma LLC engagement." line. The Redesign Guardrails company history list was not changed
+
 ---
 
 ## Pending / Future Work
