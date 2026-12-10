@@ -109,18 +109,18 @@ const ENGAGEMENTS: { title: string; desc: ReactNode }[] = [
 ];
 
 const GOVERNED = [
-  { title: 'Source traceability.', desc: 'Answers cite the authoritative source and current version.' },
+  { title: 'Source traceability:', desc: 'answers cite the authoritative source and current version' },
   {
-    title: 'Access enforcement.',
-    desc: 'People see only what their permissions allow, and access controls are tested before go-live.',
+    title: 'Access enforcement:',
+    desc: 'people see only what their permissions allow, and access controls are tested before go-live',
   },
   {
-    title: 'Honest limits.',
-    desc: 'When evidence is missing or conflicting, the system says so or escalates instead of guessing.',
+    title: 'Honest limits:',
+    desc: 'when evidence is missing or conflicting, the system says so or escalates instead of guessing',
   },
   {
-    title: 'Complete data flows.',
-    desc: 'The boundary covers logging, backups, connectors, administration and support, not only where the model runs.',
+    title: 'Complete data flows:',
+    desc: 'the boundary covers logging, backups, connectors, administration and support, not only where the model runs',
   },
 ];
 

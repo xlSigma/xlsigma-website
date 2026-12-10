@@ -312,7 +312,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Show Lean Six Sigma as a differentiator without implying xlSigma only does process-first work, using copy Andres approved verbatim (PM review in Claude Chat, 2026-11-24 and 2026-11-30). Background is in the OB1 "xlsigma.com Lean Six Sigma visibility" handoff and decision records.
 
 **What was done:**
-- Branch `feature/lss-visibility-wave-0-1`, PR to `main` (not merged)
+- Branch `feature/lss-visibility-wave-0-1`, PR #58, squash-merged to `main` as `7eeb413` (2026-12-06, see Session 16)
 - Home: two new sections after What We Do. "What the Research Says" (paper) has McKinsey, Bain, Deloitte, and IBM quote cards in a 2x2 grid with the Feldman card full width beneath, an endorsement disclaimer, and publication links that open in a new tab. "Our Approach" (navy) has the two-path copy, a branching diagram (Assessment, then Automate now or Redesign first, then Measured results; vertical stack below `md`), and buttons to `/contact?topic=ai-assessment` and `/capabilities#ai-assessment`. New pieces: `app/components/ui/QuoteCard.tsx` and `app/components/TwoPathDiagram.tsx`
 - Capabilities: new "AI Opportunity & Value Assessment" section (id `ai-assessment`, `scroll-mt-20`) between What Sets xlSigma Apart and the closing CTA
 - /semantic-to-action: engagement card 01 renamed from "Semantic-to-Action™ Opportunity Assessment" to "AI Opportunity & Value Assessment", so the site has one public name for the entry assessment
@@ -395,7 +395,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Expand /lean-six-sigma into a full explanation of xlSigma's approach to Lean Six Sigma and AI, built on Dr. Ken Feldman's book *Smarter Systems, Same Old Problems*, using the review draft Andres approved in Claude Chat (2026-12-07 to 2026-12-09) as the verbatim copy and layout spec. OB1 records start with "xlsigma.com /lean-six-sigma Wave 3" and "Dr. Ken Feldman's WRITTEN PERMISSION".
 
 **What was done:**
-- Branch `feature/lss-wave-3` off `origin/main` (`4ae444f`), built in a separate git worktree so the open `feature/capabilities-statement-pdfs` branch (PR #65) was left untouched. PR to `main` (not merged)
+- Branch `feature/lss-wave-3` off `origin/main` (`4ae444f`), built in a separate git worktree so the open `feature/capabilities-statement-pdfs` branch (PR #65) was left untouched. PR #66, squash-merged to `main` as `48b6713` (live 2026-12-09)
 - `app/lean-six-sigma/page.tsx` now has 12 sections: hero (break after "AI accelerates analysis." from 768 px), How We Work (unchanged), Why It Matters More Now (Foreword pull quote, three cards), DMAIC expanded (gate and "Where AI helps" columns from 900 px, labeled stacks below), People and AI (Three-Layer Model, three operating rules, judgment at scale), Operational Reality (Process Walk Protocol, workaround record), Sustainment (Alert-Response Chain, Ch. 8 quote, four-level maturity ladder with Level 3 as our handover standard), The Human Conditions (six cards), Where AI Fits (new Semantic-to-Action™ line), Leadership Experience (unchanged), Our Foundation (President's note, book cover and "Get the book", bio, Ken's statement, attribution, four iSixSigma links), closing CTA (unchanged)
 - New asset `public/books/smarter-systems-same-old-problems-cover.jpg` (600x858, converted from the OneDrive AVIF), rendered with `next/image`
 - `PullQuote` gained an optional `cite` prop (renders figure, blockquote, figcaption); `Button` gained an optional `newTab` prop. Existing uses are unchanged
@@ -409,7 +409,20 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - The NavBar is out of scope (a separate decision)
 
 **Open items:**
-- PR B (`fix/bullet-punctuation`, parallel bullet punctuation site-wide) starts from `origin/main` after this PR merges
+- Resolved: PR B (`fix/bullet-punctuation`) was cut from `origin/main` after the merge (Session 22)
+
+### Session 22 - 2026-12-09 (site-wide bullet punctuation, log clean-up)
+**Goal:** Make content bullet punctuation parallel across the site (PR B of the Wave 3 handoff), and clear the stale "not merged" notes in this log.
+
+**What was done:**
+- Branch `fix/bullet-punctuation` off `origin/main` (`48b6713`), in a separate worktree. PR to `main` (not merged)
+- Inventoried every `<li>` rendered inside `<main>` on all nine public routes (370 items) and classified them. Excluded: nav and footer links, tags, pills, chips and badges, diagram nodes, cards with a heading or term plus description, NAICS and contact details, quotes, link lists, and the one bullet list that forms a single sentence across items
+- Tally of the 184 in-scope content bullets: 130 without a terminal period, 37 with one, 17 ending in a question mark (left as is). Majority rule: no terminal period. 29 single-sentence bullets lost their final period (Capabilities 1, /lean-six-sigma 6, /semantic-to-action 13, Careers 9); CONTENT-INVENTORY.md updated in the same commit
+- 12 multi-sentence bullets were rewritten as one sentence each, with no final period, as Andres approved in chat on 2026-12-09: "Senior-only delivery teams ...: no juniors, no bench" (Home, Capabilities, Commercial), the Government "hits the ground running" line, the Determine and Authorize steps in both /semantic-to-action runtime examples, and the four Private AI items (label period became a colon). Final tally: 0 in-scope bullets end in a period
+- Sessions 15 and 21 now record their merges (PR #58 as `7eeb413`, PR #66 as `48b6713`)
+
+**Decisions made:**
+- The majority depends on counting short label lists (mostly on /semantic-to-action). Counting only sentence-like bullets gives 29 without a period and 37 with one, which would flip the rule. Andres chose to keep the no-period rule, counting all content bullets
 
 ---
 

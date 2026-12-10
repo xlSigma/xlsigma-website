@@ -64,7 +64,7 @@ const STAGES = [
 ];
 
 const VALUE_PROPS = [
-  'Senior-only delivery teams on every engagement. No juniors, no bench',
+  'Senior-only delivery teams on every engagement: no juniors, no bench',
   'Intelligent Workflow Automation',
   'Full-stack delivery: strategy, design, build, implement, and training',
   'Strategy Deployment, Process Improvement, Data Analytics, KPI Dashboards',

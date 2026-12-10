@@ -110,12 +110,12 @@ const JUDGMENT_AT_SCALE = [
 ];
 
 const WALK_STEPS = [
-  'Start at the customer, and define what good looks like from there.',
-  'Walk the physical flow of the work, including the waiting.',
-  'Talk to the people doing the work.',
-  'Map every handoff.',
-  'Note the workarounds.',
-  'Compare what we saw with what the AI analysis showed.',
+  'Start at the customer, and define what good looks like from there',
+  'Walk the physical flow of the work, including the waiting',
+  'Talk to the people doing the work',
+  'Map every handoff',
+  'Note the workarounds',
+  'Compare what we saw with what the AI analysis showed',
 ];
 
 const WORKAROUND_RECORD = [

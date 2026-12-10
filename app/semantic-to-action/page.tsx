@@ -24,11 +24,11 @@ export const metadata: Metadata = pageMetadata({
 /* ---------- Content ---------- */
 
 const PROBLEM_FACTS = [
-  'Information is fragmented across systems and documents.',
-  'Business terminology varies by function.',
-  'Policies are difficult to interpret consistently.',
-  'Processes contain unwritten knowledge.',
-  'Decision rights may depend on experience rather than explicit rules.',
+  'Information is fragmented across systems and documents',
+  'Business terminology varies by function',
+  'Policies are difficult to interpret consistently',
+  'Processes contain unwritten knowledge',
+  'Decision rights may depend on experience rather than explicit rules',
 ];
 
 const CORE_QUESTIONS = [
@@ -285,12 +285,12 @@ const RUNTIME_EXAMPLES = [
     title: 'In a commercial setting',
     request: 'A customer requests a $475 refund.',
     steps: [
-      { name: 'Resolve',   text: 'identifies the customer and the order across systems.' },
-      { name: 'Retrieve',  text: 'pulls the transaction, contract terms, current refund policy, and evidence.' },
-      { name: 'Interpret', text: 'determines the applicable policy version, jurisdiction, and authoritative sources.' },
-      { name: 'Determine', text: 'evaluates the refund rule against the facts. The eligibility conditions are met.' },
-      { name: 'Authorize', text: 'illustrative limits are AI agent up to $50, service representative up to $100, supervisor up to $1,000. A $475 refund requires human approval.' },
-      { name: 'Deliver',   text: 'returns the context package to the AI agent.' },
+      { name: 'Resolve',   text: 'identifies the customer and the order across systems' },
+      { name: 'Retrieve',  text: 'pulls the transaction, contract terms, current refund policy, and evidence' },
+      { name: 'Interpret', text: 'determines the applicable policy version, jurisdiction, and authoritative sources' },
+      { name: 'Determine', text: 'evaluates the refund rule against the facts and finds the eligibility conditions met' },
+      { name: 'Authorize', text: 'with illustrative limits of $50 for the AI agent, $100 for a service representative, and $1,000 for a supervisor, a $475 refund requires human approval' },
+      { name: 'Deliver',   text: 'returns the context package to the AI agent' },
     ],
     result: "The agent recognizes the amount exceeds its authority, prepares the evidence, and routes the request to a supervisor. Independently, the refund workflow verifies the approver's authority and blocks any refund above the approver's limit. After approval, the workflow issues the refund, notifies the customer, records the transaction, and measures the outcome.",
   },
@@ -298,12 +298,12 @@ const RUNTIME_EXAMPLES = [
     title: 'In a government setting',
     request: 'An applicant requests a 60-day extension on a filing deadline.',
     steps: [
-      { name: 'Resolve',   text: 'identifies the applicant and the case across records and case management systems.' },
-      { name: 'Retrieve',  text: 'pulls the case file, governing regulation, current extension policy, and documentation.' },
-      { name: 'Interpret', text: 'determines the applicable policy version, program context, and authoritative sources.' },
-      { name: 'Determine', text: 'evaluates the extension rule against the facts. The qualifying conditions are met.' },
-      { name: 'Authorize', text: 'illustrative limits are analyst up to 30 days, supervisor up to 90 days. A 60-day extension requires supervisor approval.' },
-      { name: 'Deliver',   text: 'returns the context package to the AI agent.' },
+      { name: 'Resolve',   text: 'identifies the applicant and the case across records and case management systems' },
+      { name: 'Retrieve',  text: 'pulls the case file, governing regulation, current extension policy, and documentation' },
+      { name: 'Interpret', text: 'determines the applicable policy version, program context, and authoritative sources' },
+      { name: 'Determine', text: 'evaluates the extension rule against the facts and finds the qualifying conditions met' },
+      { name: 'Authorize', text: 'with illustrative limits of 30 days for an analyst and 90 days for a supervisor, a 60-day extension requires supervisor approval' },
+      { name: 'Deliver',   text: 'returns the context package to the AI agent' },
     ],
     result: "The agent assembles the case summary and routes the request to a supervisor. Independently, the case workflow verifies the approver's authority and blocks any extension beyond the approver's limit. After approval, the workflow records the determination, notifies the applicant, and measures timeliness and compliance.",
   },
