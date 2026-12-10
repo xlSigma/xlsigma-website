@@ -119,7 +119,7 @@ const PRACTITIONER_QUOTE = {
   href:        'https://www.amazon.com/SMARTER-SYSTEMS-SAME-OLD-PROBLEMS/dp/B0GZ9GTGZ2',
 };
 
-const CREDENTIAL_TAGS =['SDVOSB', 'FL OSD Veteran CBE (pending)'];
+const CREDENTIAL_TAGS = ['SDVOSB', 'FDOT-Certified SB', 'FL OSD Veteran CBE (pending)'];
 
 export default function HomePage() {
   return (

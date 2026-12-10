@@ -64,6 +64,7 @@ xlSigma LLC
 Senior-level consulting and technology services for commercial and government clients.
 - SDVOSB
 - Veteran-Owned SB
+- FDOT-Certified SB
 - FL OSD Veteran CBE (pending)
 -
 ## Navigation
@@ -173,6 +174,7 @@ Large firms send senior partners to sell, then deliver with junior staff. xlSigm
 - Strategy Deployment, Process Improvement, Data Analytics, KPI Dashboards
 - Leadership: Lean Six Sigma Master Black Belts with Fortune 500 track record / Professional experience across PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank, and Federal Government agencies (second sentence on its own row, same list item)
 - SDVOSB
+- FDOT-Certified SB
 - FL OSD Veteran CBE (pending)
 -
 ## Federal Prime Contractor?
@@ -967,6 +969,12 @@ Service-Disabled Veteran-Owned
 -
 VOSB
 Veteran-Owned Small Business
+-
+SDB
+Small Disadvantaged Business, SAM.gov self-certified
+-
+FDOT
+Certified Small Business
 -
 SAM.gov
 Active Registration
