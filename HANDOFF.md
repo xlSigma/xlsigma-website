@@ -66,6 +66,7 @@ A Claude Code preview config lives in `.claude/launch.json` (port 3001). It is n
 | /semantic-to-action      | app/semantic-to-action/page.tsx         | Long-form Semantic-to-Action explainer (16 sections)     |
 | /private-ai              | app/private-ai/page.tsx                 | Private AI offering page, sector-neutral (added 2026-11-04) |
 | /commercial              | app/commercial/page.tsx                 | Commercial enterprises audience                          |
+| /commercial/manufacturing | app/commercial/manufacturing/page.tsx  | Industrial and discrete manufacturing (commercial audience), linked from the Commercial Manufacturing card only, no header or footer link (added 2026-12-10) |
 | /government-contracting  | app/government-contracting/page.tsx     | Federal primes audience, leaders' experience (#past-performance) |
 | /careers                 | app/careers/page.tsx                    | Talent community page and application form               |
 | /contact                 | app/contact/page.tsx                    | Contact form and details                                 |

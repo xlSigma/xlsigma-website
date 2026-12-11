@@ -946,9 +946,65 @@ Banking, KYC, regulatory operations
 Clinical & administrative workflows
 -
 ### Manufacturing
-Operations & supply chain
+Plant operations, quality & supply chain
+Manufacturing at xlSigma {{→ /commercial/manufacturing}} (arrow icon hidden from assistive technology; only the Manufacturing card has a link)
 ## Let's Talk Transformation
 Whether you're tackling a single process bottleneck or an enterprise-wide transformation, xlSigma is ready to engage.
+Start the Conversation {{→ /contact}}
+
+---
+
+## Manufacturing (`/commercial/manufacturing`)
+
+Added 2026-12-10 (approved by Andres, copy verbatim from the approved handoff). Commercial audience page for industrial technology and discrete manufacturing. Reached from the Commercial "Industries We Serve" Manufacturing card; no header or footer link. Army depots and arsenals stay on the Government page. Emerson, Alco Controls, Liebert, and GE appear only in the Leadership Experience section.
+
+Meta title: AI-Enabled Operations for Industrial Manufacturers | xlSigma
+Meta description: xlSigma helps industrial and discrete manufacturers turn AI, automation, and Lean Six Sigma into measured, sustained operational results.
+
+[image alt: xlSigma medallion]
+# AI-Enabled Operations for Industrial Manufacturers
+We help manufacturers turn AI and automation into measured, sustained gains on the plant floor and in the operations behind it. Our work is grounded in Lean Six Sigma and led by a Master Black Belt with multi-plant quality leadership experience.
+The Challenge
+## AI pilots are easy to start. Results are hard to keep.
+Manufacturers are not short on AI pilots. What they lack is the discipline that turns a pilot into a lasting result: a clear baseline, a measured gain, and a control plan that holds after the project team moves on. Lean Six Sigma calls this the Control phase, and it is the step AI programs most often skip. It is where we start.
+Where We Focus
+## Industrial Technology and Discrete Manufacturing
+-
+### Industrial Automation & Controls
+Controls, instrumentation, and automation equipment
+-
+### HVAC, Refrigeration & Building Technology
+Climate, refrigeration, and building systems
+-
+### Data Center Power & Cooling
+Critical power and thermal management
+-
+### Aerospace & Defense Manufacturing
+Mission-critical production for defense programs
+Supporting a federal depot, arsenal, or prime contract? See Government Contracting{{→ /government-contracting}}
+What We Improve
+## Operational Problems Worth Solving
+- Quality and defect reduction, from incoming material to final test
+- Throughput and capacity without adding headcount or floor space
+- Supply chain and materials exceptions that stall production
+- Engineering change and new product introduction cycle times
+- Field service and project execution performance
+- Back-office integration after acquisitions
+- Capturing the know-how of experienced operators and engineers before it walks out the door
+How We Engage
+## Start with one workflow
+Most engagements begin with an AI Opportunity & Value Assessment, scoped to one workflow and one operations leader. We look at how the work flows today, where time, cost, and quality are lost, and which steps are ready to automate now and which need redesign first. You leave with a prioritized, sequenced plan tied to measurable results.
+Start with an AI Opportunity & Value Assessment {{→ /contact?topic=ai-assessment}}
+What the assessment covers {{→ /capabilities#ai-assessment}}
+Leadership Experience
+10 plants | 4 countries (visual figure pair, stacked; hidden from assistive technology)
+[sr-only: Quality leadership across 10 plants in 4 countries.]
+## Quality Leadership Across Two Manufacturing Divisions
+Andres Slack, xlSigma's President, led quality assurance for 10 manufacturing plants across two divisions of Emerson, Alco Controls and Liebert, with plants in the United States, Mexico, Germany, and the Czech Republic. Before that, at GE, he worked in technical marketing, as the link between manufacturing and sales. A Lean Six Sigma Master Black Belt, he has facilitated more than 20 Kaizen events over his career.
+Leadership experience. Not an xlSigma LLC engagement.
+More leadership experience {{→ /government-contracting#past-performance}}
+## Let's start with the workflow behind your next operating target.
+Whether it is a quality problem, a throughput constraint, or an AI pilot that has not paid off, we will help you find where to start.
 Start the Conversation {{→ /contact}}
 
 ---
@@ -1206,3 +1262,4 @@ These conflict with, or sit near, the project constraints. Nothing here was edit
 - Hardcoded `#B8820A` in the careers email template replaced with `#8A6A1F`.
 - Stale contact-form checkbox section removed from `HANDOFF.md`.
 - 2026-12-10, Home hero service list (approved by Andres): "Business Process Redesign" became "Process Redesign & Optimization". Six bullets, order unchanged; the Government project tags keep "Business Process Redesign".
+- 2026-12-10, Manufacturing page and Commercial card (approved by Andres): new page `/commercial/manufacturing` (six sections, in the sitemap, no header or footer link). The Commercial Manufacturing card subtitle "Operations & supply chain" became "Plant operations, quality & supply chain", with a "Manufacturing at xlSigma" link to the new page. Commercial metadata unchanged. Alco Controls and Liebert are named in the new page's Leadership Experience section only.
