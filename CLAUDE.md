@@ -504,7 +504,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Make the long /semantic-to-action page easier to move around, as Andres directed in the session.
 
 **What was done:**
-- Branch `feature/s2a-on-this-page` off `origin/main` (`da960e9`)
+- Branch `feature/s2a-on-this-page`, PR #72, squash-merged to `main` as `df568e3` (live 2026-12-25)
 - Hero: "Explore the approach below" and its arrow are now a link to `#problem` (same wording, size, and position)
 - New "On this page" band below the hero with six links that reuse the existing section labels: The Problem, Architecture, Context Services, Example, How Clients Can Engage, Why xlSigma. "On this page" is the only new copy
 - The band is sticky under the site header, 48 px tall, `bg-navy-light` with `tone-navy` (white links 11.4:1, gold label 4.75:1). Below `lg` the links are one line that scrolls sideways; below `sm` the label is screen-reader-only
@@ -520,7 +520,16 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 
 **Open items:**
 - Optional: highlight the current section in the band
-- Uncommitted NavBar changes (menus close on scroll, mobile menu scrolls when taller than the screen) are in Andres's local working tree and are not part of this PR
+- Resolved in Session 28: the uncommitted NavBar changes in the local working tree
+
+### Session 28 - 2026-12-25 (header menus close on scroll)
+**Goal:** Finish the NavBar changes that had been uncommitted in Andres's local working tree since about 2026-12-15.
+
+**What was done:**
+- Branch `fix/navbar-close-on-scroll` off `origin/main` (`df568e3`)
+- Scrolling the page more than 16 px closes the desktop Capabilities menu and the mobile menu. The mobile menu scrolls inside itself when it is taller than the screen (from the local working tree)
+- Added after testing: when a menu closes on scroll, keyboard focus inside it returns to its button; and the mobile menu overlays the page (`absolute top-full`) instead of pushing the content down, which had shifted the page and swallowed the scroll near the top of a page
+- Checked (emulated, production build) at 1280 px, 390x844, and 390x400: open, close, Escape, Tab, link navigation, and a scroll with the menu open, with no console errors. No copy changes
 
 ---
 
