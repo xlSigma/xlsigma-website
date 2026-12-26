@@ -51,6 +51,7 @@ export default function NavBar() {
 
   const menuWrap   = useRef<HTMLDivElement>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const mobileButton = useRef<HTMLButtonElement>(null);
 
   // A route change closes both menus.
   if (pathname !== lastPath) {
@@ -68,6 +69,28 @@ export default function NavBar() {
     document.addEventListener('pointerdown', onPointerDown);
     return () => document.removeEventListener('pointerdown', onPointerDown);
   }, [menuOpen]);
+
+  // Scrolling the page closes either menu, so it never covers the content.
+  // A small threshold ignores the jitter of mobile address bars resizing.
+  // Focus inside a closing menu returns to its button, as Escape does.
+  useEffect(() => {
+    if (!open && !menuOpen) return;
+    const startY = window.scrollY;
+    function onScroll() {
+      if (Math.abs(window.scrollY - startY) > 16) {
+        const focused = document.activeElement;
+        if (menuWrap.current?.contains(focused)) {
+          menuButton.current?.focus({ preventScroll: true });
+        } else if (document.getElementById(MOBILE_ID)?.contains(focused)) {
+          mobileButton.current?.focus({ preventScroll: true });
+        }
+        setOpen(false);
+        setMenuOpen(false);
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [open, menuOpen]);
 
   function onMenuKeyDown(e: KeyboardEvent) {
     if (e.key === 'Escape' && menuOpen) {
@@ -185,6 +208,7 @@ export default function NavBar() {
 
         {/* Mobile hamburger */}
         <button
+          ref={mobileButton}
           type="button"
           onClick={toggleMobile}
           className="md:hidden text-white p-1"
@@ -196,9 +220,9 @@ export default function NavBar() {
         </button>
       </div>
 
-      {/* Mobile menu */}
+      {/* Mobile menu: overlays the page, so opening or closing it never shifts the content */}
       {open && (
-        <nav id={MOBILE_ID} aria-label="Main" className="md:hidden bg-navy-dark px-4 py-4 space-y-1 border-t border-slate-700">
+        <nav id={MOBILE_ID} aria-label="Main" className="md:hidden absolute inset-x-0 top-full shadow-lg bg-navy-dark px-4 py-4 space-y-1 border-t border-slate-700 max-h-[calc(100dvh-3.5rem)] overflow-y-auto overscroll-contain">
           {BEFORE.map((l) => mobileLink(l))}
 
           <button
