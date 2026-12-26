@@ -25,7 +25,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - **Source of truth is the TSX files.** The old generator scripts (`xlsigma-files.ps1` and friends) were removed; they are in git history only. Do not restore or run them. HANDOFF.md is edited directly.
 - **Copy freeze.** `CONTENT-INVENTORY.md` is the verbatim copy checkpoint for every page. No new text, no rewrites, no new sections unless the user asks. Report copy that does not fit a layout; do not edit it. When an approved copy change is made, update the inventory in the same commit.
 - **Git.** Push only when the user asks in chat. Never merge into or push to `main` without explicit approval. Do not delete files without asking.
-- **Business facts.** Never reference MBE or minority-owned status. Active certifications only: SDVOSB, Veteran-Owned SB, FDOT-Certified Small Business (tag form "FDOT-Certified SB"), and the SAM.gov Small Disadvantaged Business (SDB) self-certification, which appears only on the Government page and is always labeled self-certified; Florida OSD Veteran CBE (pending). FDOT DBE is pending and must not appear until granted. SAM.gov registration appears only on the Government page. NAICS codes: 541511, 541512, 541611, 541614, 541618 only (541512 re-added 2026-10-02 at Andres's direction); flag any other code, do not silently fix. Company history references: PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank (IBM re-added and PwC, Xerox, TD Bank added 2026-10-27 at Andres's direction).
+- **Business facts.** Never reference MBE or minority-owned status. Active certifications only: SDVOSB, Veteran-Owned SB, FDOT-Certified Small Business (tag form "FDOT-Certified SB"), Florida OSD Veteran CBE (tag form "FL OSD Veteran CBE"), and the SAM.gov Small Disadvantaged Business (SDB) self-certification, which appears only on the Government page and is always labeled self-certified. FDOT DBE is pending and must not appear until granted. SAM.gov registration appears only on the Government page. NAICS codes: 541511, 541512, 541611, 541614, 541618 only (541512 re-added 2026-10-02 at Andres's direction); flag any other code, do not silently fix. Company history references: PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank (IBM re-added and PwC, Xerox, TD Bank added 2026-10-27 at Andres's direction).
 - **Contact facts.** Phone (813) 539-8229 ("Call or text"). Mailing address: 4522 W Village Dr, Unit #1563, Tampa, FL 33624. Update every place if these change (footer, contact page, HANDOFF.md).
 - **No pricing on the website.** Pricing is never published. No prices, rates, fees, price ranges, "starting at" figures, or rate-card details in site copy, metadata, or `CONTENT-INVENTORY.md`, for any offering.
 - **Preserve recent copy.** "Department of War" and "Public Health" labels; the Semantic-to-Action signature line placements (homepage teaser, Capabilities under the diagram, Commercial pull quote, and the Semantic-to-Action page hero; not in the homepage hero); lint and typo fixes. Write the trademark as Semantic-to-Action™.
@@ -526,10 +526,23 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 **Goal:** Finish the NavBar changes that had been uncommitted in Andres's local working tree since about 2026-12-15.
 
 **What was done:**
-- Branch `fix/navbar-close-on-scroll` off `origin/main` (`df568e3`)
+- Branch `fix/navbar-close-on-scroll`, PR #73, squash-merged to `main` as `a8390b2` (2026-12-25)
 - Scrolling the page more than 16 px closes the desktop Capabilities menu and the mobile menu. The mobile menu scrolls inside itself when it is taller than the screen (from the local working tree)
 - Added after testing: when a menu closes on scroll, keyboard focus inside it returns to its button; and the mobile menu overlays the page (`absolute top-full`) instead of pushing the content down, which had shifted the page and swallowed the scroll near the top of a page
 - Checked (emulated, production build) at 1280 px, 390x844, and 390x400: open, close, Escape, Tab, link navigation, and a scroll with the menu open, with no console errors. No copy changes
+
+### Session 29 - 2026-12-25 (footer UEI and CAGE Code, FL OSD Veteran CBE)
+**Goal:** Add the federal identifiers to the footer and apply Andres's 2026-12-13 decision on the Florida OSD Veteran CBE.
+
+**What was done:**
+- Branch `feature/footer-identifiers-cbe` off `origin/main` (`a8390b2`)
+- Footer (site-wide): UEI (WRYJB5D4KBA7) and CAGE Code (7ASD1) below NAICS, side by side in the same heading style. Values match both published Capabilities Statement PDFs
+- "FL OSD Veteran CBE (pending)" became "FL OSD Veteran CBE" in the footer and Home credential tags. The certification guardrail and HANDOFF.md business facts were updated to match
+- CONTENT-INVENTORY.md updated in the same PR
+
+**Decisions made:**
+- Florida OSD Veteran CBE is treated as certified (Andres, 2026-12-13, confirmed 2026-12-25); this supersedes the Session 24 "(pending)" decision. FDOT DBE is still pending and not shown
+- SAM.gov registration still appears on the Government page only
 
 ---
 
