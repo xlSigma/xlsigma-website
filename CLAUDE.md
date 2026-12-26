@@ -500,6 +500,28 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - No header or footer link for now; the page is reached from the Commercial card and the sitemap
 - Alco Controls and Liebert (Emerson divisions) are named only in the Manufacturing Leadership Experience section, with the "Not an xlSigma LLC engagement." line. The Redesign Guardrails company history list was not changed
 
+### Session 27 - 2026-12-25 (Semantic-to-Action page navigation)
+**Goal:** Make the long /semantic-to-action page easier to move around, as Andres directed in the session.
+
+**What was done:**
+- Branch `feature/s2a-on-this-page` off `origin/main` (`da960e9`)
+- Hero: "Explore the approach below" and its arrow are now a link to `#problem` (same wording, size, and position)
+- New "On this page" band below the hero with six links that reuse the existing section labels: The Problem, Architecture, Context Services, Example, How Clients Can Engage, Why xlSigma. "On this page" is the only new copy
+- The band is sticky under the site header, 48 px tall, `bg-navy-light` with `tone-navy` (white links 11.4:1, gold label 4.75:1). Below `lg` the links are one line that scrolls sideways; below `sm` the label is screen-reader-only
+- Jump targets sit on each section's intro and use `scroll-mt-32`, so every link stops one line below the band. `#architecture` and `#context-services` moved from the section to its intro (same ids). `SectionIntro` gained an optional `anchor` prop
+- The Problem: tighter spacing (`space-y-4`, list rows `py-2.5`) so the whole section fits on Andres's screen
+- CONTENT-INVENTORY.md updated in the same PR
+- Visual check (emulated, production build): 390, 768, 1024, and 1187 px; all links land with a 24 to 28 px gap, no horizontal page overflow, no console errors
+
+**Decisions made:**
+- No "Next" link at the end of each section: 14 more links on a page where most sections are taller than the screen
+- One fixed band color rather than swapping white and paper by section: no section uses the lighter navy, and no scroll script is needed
+- The band's `top-14 md:top-13` and the `scroll-mt-32` targets depend on the header height (56 px, 52 px from `md`) and the band height (48 px); if either changes, update them together
+
+**Open items:**
+- Optional: highlight the current section in the band
+- Uncommitted NavBar changes (menus close on scroll, mobile menu scrolls when taller than the screen) are in Andres's local working tree and are not part of this PR
+
 ---
 
 ## Pending / Future Work

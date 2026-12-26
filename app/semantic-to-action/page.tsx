@@ -23,6 +23,15 @@ export const metadata: Metadata = pageMetadata({
 
 /* ---------- Content ---------- */
 
+const PAGE_LINKS = [
+  { label: 'The Problem',            href: '#problem' },
+  { label: 'Architecture',           href: '#architecture' },
+  { label: 'Context Services',       href: '#context-services' },
+  { label: 'Example',                href: '#example' },
+  { label: 'How Clients Can Engage', href: '#engage' },
+  { label: 'Why xlSigma',            href: '#why-xlsigma' },
+];
+
 const PROBLEM_FACTS = [
   'Information is fragmented across systems and documents',
   'Business terminology varies by function',
@@ -339,11 +348,12 @@ function BulletList({ items, className = '' }: { items: string[]; className?: st
   );
 }
 
+/** `anchor` makes the intro a jump target that lands one line below the sticky header. */
 function SectionIntro({
-  eyebrow, id, children, className = '',
-}: { eyebrow: string; id: string; children: ReactNode; className?: string }) {
+  eyebrow, id, anchor, children, className = '',
+}: { eyebrow: string; id: string; anchor?: string; children: ReactNode; className?: string }) {
   return (
-    <div className={className}>
+    <div id={anchor} className={`${anchor ? 'scroll-mt-32' : ''} ${className}`}>
       <Eyebrow className="mb-5">{eyebrow}</Eyebrow>
       <Rule variant="gold" className="mb-6" />
       <Headline id={id} level={2} size="xl">{children}</Headline>
@@ -379,20 +389,46 @@ export default function SemanticToActionPage() {
           <br />
           <span className="text-gold">The goal is better business performance enabled by AI.</span>
         </p>
-        <p className="mt-12 flex items-center justify-center gap-2 text-[0.8125rem] font-semibold uppercase tracking-[0.18em] text-(--accent)">
-          Explore the approach below
-          <ArrowDown size={16} aria-hidden="true" />
+        <p className="-mb-3 mt-9">
+          <a
+            href="#problem"
+            className="inline-flex items-center justify-center gap-2 py-3 text-[0.8125rem] font-semibold uppercase tracking-[0.18em] text-(--accent) underline-offset-4 hover:underline"
+          >
+            Explore the approach below
+            <ArrowDown size={16} aria-hidden="true" />
+          </a>
         </p>
       </MedallionHero>
+
+      {/* ON THIS PAGE: sticks under the header (56px tall, 52px from md). Jump targets use scroll-mt-32 to clear both. */}
+      <nav aria-labelledby="on-this-page" className="sticky top-14 z-40 border-b border-(--rule) bg-navy-light tone-navy md:top-13">
+        <ContentContainer className="flex items-center gap-x-8 lg:justify-between">
+          <p id="on-this-page" className="sr-only shrink-0 text-[0.8125rem] font-semibold uppercase tracking-[0.18em] text-(--accent) sm:not-sr-only">
+            On this page
+          </p>
+          <ul className="-mr-6 flex min-w-0 gap-x-6 overflow-x-auto pr-6 [scrollbar-width:none] md:-mr-10 md:pr-10 lg:mr-0 lg:gap-x-7 lg:overflow-visible lg:pr-0">
+            {PAGE_LINKS.map((l) => (
+              <li key={l.href} className="shrink-0">
+                <a
+                  href={l.href}
+                  className="inline-block py-3 text-[0.9375rem] leading-[1.4375rem] whitespace-nowrap -outline-offset-2 font-semibold text-(--fg) decoration-(--accent) underline-offset-4 hover:underline"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </ContentContainer>
+      </nav>
 
       {/* 1. THE PROBLEM */}
       <Section variant="white" aria-labelledby="problem-heading">
         <ContentContainer>
-          <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
+          <div id="problem" className="grid scroll-mt-32 gap-10 lg:grid-cols-12 lg:gap-16">
             <SectionIntro eyebrow="The Problem" id="problem-heading" className="lg:col-span-5">
               AI is advancing faster than most organizations&apos; ability to operationalize it.
             </SectionIntro>
-            <div className="space-y-6 text-lead text-(--fg-muted) lg:col-span-7">
+            <div className="space-y-4 text-lead text-(--fg-muted) lg:col-span-7">
               <p>
                 Many organizations have valuable data, capable technology, experienced people,
                 documented processes, and growing access to&nbsp;AI.
@@ -402,7 +438,7 @@ export default function SemanticToActionPage() {
               </p>
               <ul className="border-b border-(--rule) text-base">
                 {PROBLEM_FACTS.map((f) => (
-                  <li key={f} className="border-t border-(--rule) py-4 text-(--fg)">{f}</li>
+                  <li key={f} className="border-t border-(--rule) py-2.5 text-(--fg)">{f}</li>
                 ))}
               </ul>
               <p>Then an AI agent is introduced and expected to understand all of it.</p>
@@ -456,9 +492,9 @@ export default function SemanticToActionPage() {
       </Section>
 
       {/* 3. ARCHITECTURE */}
-      <Section variant="navy" id="architecture" className="scroll-mt-20" aria-labelledby="arch-heading">
+      <Section variant="navy" aria-labelledby="arch-heading">
         <ContentContainer>
-          <div className="mb-12 max-w-3xl">
+          <div id="architecture" className="mb-12 max-w-3xl scroll-mt-32">
             <Eyebrow className="mb-5">Architecture</Eyebrow>
             <Rule variant="gold" className="mb-6" />
             <Headline id="arch-heading" level={2} size="xl">
@@ -511,10 +547,10 @@ export default function SemanticToActionPage() {
       </Section>
 
       {/* CONTEXT SERVICES */}
-      <Section variant="white" id="context-services" className="scroll-mt-20" aria-labelledby="context-heading">
+      <Section variant="white" aria-labelledby="context-heading">
         <ContentContainer>
           <div className="mb-12 grid gap-10 lg:grid-cols-12 lg:gap-16">
-            <SectionIntro eyebrow="Context Services" id="context-heading" className="lg:col-span-5">
+            <SectionIntro eyebrow="Context Services" id="context-heading" anchor="context-services" className="lg:col-span-5">
               How AI gets the context it needs
             </SectionIntro>
             <p className="text-lead text-(--fg-muted) lg:col-span-7 lg:self-end">
@@ -856,7 +892,7 @@ export default function SemanticToActionPage() {
         <ContentContainer>
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="flex flex-col lg:col-span-5">
-              <SectionIntro eyebrow="Example" id="example-heading" className="mb-8">
+              <SectionIntro eyebrow="Example" id="example-heading" anchor="example" className="mb-8">
                 What does Semantic-to-Action™ look like in practice?
               </SectionIntro>
               <p className="mb-8 text-lead text-(--fg-muted)">
@@ -970,7 +1006,7 @@ export default function SemanticToActionPage() {
       {/* 10. ENGAGEMENT PATHWAYS */}
       <Section variant="paper" aria-labelledby="engage-heading">
         <ContentContainer>
-          <SectionIntro eyebrow="How Clients Can Engage" id="engage-heading" className="mb-12 max-w-3xl">
+          <SectionIntro eyebrow="How Clients Can Engage" id="engage-heading" anchor="engage" className="mb-12 max-w-3xl">
             Start where the business case justifies starting
           </SectionIntro>
           <ol className="grid list-none gap-5 p-0 md:grid-cols-2">
@@ -1000,7 +1036,7 @@ export default function SemanticToActionPage() {
         <ContentContainer>
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-5">
-              <SectionIntro eyebrow="Why xlSigma" id="why-heading" className="mb-8">
+              <SectionIntro eyebrow="Why xlSigma" id="why-heading" anchor="why-xlsigma" className="mb-8">
                 Business transformation first{' '}
                 <span className="block">Technology where it creates value</span>
               </SectionIntro>

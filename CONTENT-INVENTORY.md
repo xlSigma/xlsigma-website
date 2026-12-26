@@ -304,7 +304,14 @@ AI can only act effectively when it understands the organization around it.
 Semantic-to-Action™ is xlSigma's approach for connecting enterprise knowledge, business processes, policies, decision authority, and AI-enabled automation into a coherent operating architecture.
 The goal is not simply better AI.
 The goal is better business performance enabled by AI.
-Explore the approach below
+Explore the approach below{{→ #problem}}
+On this page
+- The Problem{{→ #problem}}
+- Architecture{{→ #architecture}}
+- Context Services{{→ #context-services}}
+- Example{{→ #example}}
+- How Clients Can Engage{{→ #engage}}
+- Why xlSigma{{→ #why-xlsigma}}
 The Problem
 ## AI is advancing faster than most organizations' ability to operationalize it.
 Many organizations have valuable data, capable technology, experienced people, documented processes, and growing access to AI.
