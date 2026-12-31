@@ -42,10 +42,16 @@ export async function POST(request: NextRequest) {
       return Response.json({ error: 'Name, email, and message are required.' }, { status: 400 });
     }
 
-    // 14-day trial: flagged submissions are still emailed, tagged, and answered with 200.
+    // A submission flagged by both checks is dropped: no email, and the same 200 as a normal submission.
+    // One flag alone may be a real person, so it is still emailed, tagged. Rule set after the
+    // 2026-12-07 to 2026-12-21 trial. Log the reasons only, never field contents.
     const flags: FlagReason[] = [];
     if (website) flags.push('honeypot');
     if (await botIdFlagged()) flags.push('botid');
+    if (flags.includes('honeypot') && flags.includes('botid')) {
+      console.log('[contact/route] Submission dropped, flag reasons:', flags.join(', '));
+      return Response.json({ success: true });
+    }
     const flagTag = flags.length ? '[Suspected bot] ' : '';
     if (flags.length) {
       console.log('[contact/route] Suspected bot, flag reasons:', flags.join(', '));

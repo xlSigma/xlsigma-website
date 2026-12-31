@@ -373,7 +373,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Trial: flagged submissions are still emailed for 14 days after this PR merges (trial end = merge date + 14 days; 2026-12-21 if it merges on 2026-12-07, correct this date at merge)
 
 **Open items:**
-- Follow-up PR after the trial ends: drop flagged submissions (still answer 200) instead of emailing them, based on what the tagged emails show
+- Resolved in Session 32: the trial ended 2026-12-21, and only submissions flagged by both checks are dropped
 
 ### Session 19 - 2026-12-07 (Lean Six Sigma visibility, Wave 2)
 **Goal:** Publish the approved /lean-six-sigma page and relabel the Government past-performance section as leadership experience, using copy Andres approved verbatim in Claude Chat on 2026-12-07 (OB1 "Wave 2 copy deck FULLY APPROVED").
@@ -559,10 +559,28 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Session 29 is the footer entry on `feature/footer-identifiers-cbe`
 - Visual check (emulated, production build) at 1440 px (1x and 2x) and 390 px (3x): all four edges fade with no visible seam, no horizontal overflow, no console errors
 
+### Session 32 - 2026-12-31 (Contact form drops confirmed bots)
+**Goal:** Close the Session 18 bot-protection trial and apply Andres's 2026-12-30 decision on flagged /contact submissions.
+
+**Trial results (since 2026-12-07, tests excluded; reported by Andres):** 11 submissions
+- 6 flagged by both honeypot and botid: 5 gibberish, 1 generic quote request
+- 2 flagged by botid only, possibly from a real person
+- 3 untagged, all ordinary messages
+- No gibberish arrived untagged, and nothing was flagged by the honeypot alone
+
+**What was done:**
+- Branch `fix/contact-drop-confirmed-bots` off `origin/main` (`3f8d2b7`)
+- `app/api/contact/route.ts`: when both checks flag a submission, the route skips Resend and returns the same 200 success response as a normal submission. It logs only that a submission was dropped and the flag reasons
+- Unchanged: single-flag tagging, the BotID fail-open behavior, the Careers route, and all visible copy
+- HANDOFF.md Contact Form section and the CONTENT-INVENTORY.md notification email note updated. The trial was removed from Pending
+- Preview test results are recorded in the PR
+
+**Decisions made:**
+- Drop only when BOTH honeypot and botid flag a submission; one flag alone is still emailed with "[Suspected bot] ". This replaces the original plan to drop every flagged submission
+
 ---
 
 ## Pending / Future Work
 
 - [ ] Review the DMARC aggregate reports sent to dmarc@xlsigma.com and decide on moving `_dmarc` to `p=quarantine` in 2 to 4 weeks (between 2026-12-14 and 2026-12-28); a DNS change that needs Andres's approval. See HANDOFF.md
-- [ ] Contact bot-protection trial (Session 18): when 14 days have passed since the merge, review the "[Suspected bot]" emails and open the follow-up PR that drops flagged submissions
 - [ ] Add more sessions to this log as work continues
