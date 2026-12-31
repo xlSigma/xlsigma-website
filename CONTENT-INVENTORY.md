@@ -91,7 +91,7 @@ Senior-level consulting and technology services for commercial and government cl
 Meta title: xlSigma | AI-Enabled Operations, Automation & Enterprise Transformation
 Meta description: xlSigma helps commercial and government organizations improve performance through Lean Six Sigma, enterprise knowledge and semantic transformation, AI agents, intelligent automation, analytics, and technology-enabled transformation.
 
-[image alt: xlSigma: AI, Automation and Enterprise Knowledge Transformation. Powered by Lean Six Sigma. Service-Disabled Veteran-Owned Small Business, SDVOSB.]
+[image alt: xlSigma: AI, Automation and Enterprise Knowledge Transformation. Powered by Lean Six Sigma.]
 # Senior-Level Consulting for AI-Enabled Operations
 - Operationalizing AI
 - AI & Intelligent Automation

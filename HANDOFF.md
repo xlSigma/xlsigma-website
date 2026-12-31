@@ -151,7 +151,7 @@ Colors (Tailwind @theme tokens, usable as bg-navy, text-gold, border-rule, and s
     gold-pale #FDF6E3
     ink #14202F    ink-muted #465163   (text on light sections)
     rule #D8D4C6   rule-navy #2B4162   input-line #7A8394
-    banner-top #071319  banner-bottom #061018   (sampled from the home banner edges)
+    banner-top #010D14  banner-bottom #010B11   (sampled from the home banner edges)
 
 Tone variables: sections add a tone class (`tone-light`, `tone-paper`, `tone-navy`) that sets
 `--fg`, `--fg-muted`, `--accent`, `--rule`, and button colors. Primitives read these variables, so
@@ -170,10 +170,14 @@ Rules of thumb:
 
 ## Home Banner
 
-public/xlsigma_banner_260717.jpg is 1128x191. It is capped at its native width so it stays crisp,
-and its edges fade into the hero background (see `.banner-mask` and the banner tokens). It is small
-on phones, so its fine print is hard to read there. public/xlSigma Banner 1.png (1933x813) is a
-higher-resolution alternative with a different layout and its own text.
+public/xlsigma-banner-2170x360.png (2170x360) is the canonical home banner since 2026-12-30, an
+unaltered copy of "xlSigma banner 2170x360.png" in the SharePoint xlBranding\xlAssets\xlSigma folder.
+It displays at up to 1128 px wide, so high-density screens get close to twice the pixels, and its edges
+fade into the hero background (see `.banner-mask` and the banner tokens). It is served at quality 90,
+which must stay in `images.qualities` in next.config.ts or Next.js falls back to 75. The artwork has no
+SDVOSB line; the SDVOSB tag appears elsewhere on the page. It is small on phones.
+public/xlsigma_banner_260717.jpg (1128x191) is the previous banner, and public/xlSigma Banner 1.png
+(1933x813) is an older alternative layout; the site uses neither.
 
 ---
 
