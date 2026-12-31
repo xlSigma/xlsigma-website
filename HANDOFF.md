@@ -229,12 +229,19 @@ Bot protection (added 2026-12-07, Session 18). Two checks run on every submissio
   without the BotID client (curl, or fetch from outside the site) is flagged in deployed builds. Any
   other path that calls `checkBotId()` must also be listed in `protect`, or every request is flagged.
 
-Trial mode (14 days from the merge of the PR that added this). A flagged submission is still emailed
-with "[Suspected bot] " in front of the subject (before any topic prefix, for example
-"[Suspected bot] AI Assessment | New Contact Form Submission | name") and a "Flag reason" row in the
-body. The API returns 200 either way, so a bot learns nothing. The route logs only the flag reasons,
-never field contents. A follow-up PR after the trial drops flagged submissions instead of sending
-them.
+What happens to a flagged submission (rule set by Andres on 2026-12-30, after the trial that ran from
+2026-12-07 to 2026-12-21; results in CLAUDE.md, Session 32):
+
+- Both flags ("honeypot" and "botid"): dropped. No email is sent and there is no copy to recover; the
+  only trace is the log line "Submission dropped, flag reasons: honeypot, botid".
+- One flag only: still emailed, because it may be a real person. The subject starts with
+  "[Suspected bot] " (before any topic prefix, for example
+  "[Suspected bot] AI Assessment | New Contact Form Submission | name") and the body gets a
+  "Flag reason" row.
+- No flags: emailed as usual.
+
+The API returns the same 200 response in all three cases, so a bot learns nothing. The route logs only
+the flag reasons for flagged submissions, never field contents.
 
 ---
 
