@@ -15,7 +15,7 @@ const NAV_LINKS = [
   { href: '/contact',                label: 'Contact'      },
 ];
 
-const CERTIFICATIONS = ['SDVOSB', 'Veteran-Owned SB', 'FDOT-Certified SB', 'FL OSD Veteran CBE (pending)'];
+const CERTIFICATIONS = ['SDVOSB', 'Veteran-Owned SB', 'FDOT-Certified SB', 'FL OSD Veteran CBE'];
 
 const HEADING = 'mb-3 text-[0.8125rem] font-semibold uppercase tracking-[0.18em] text-(--accent)';
 const LINK    = 'underline-offset-4 transition-colors hover:text-gold hover:underline';
@@ -69,6 +69,16 @@ export default function Footer() {
             <div className="mt-6">
               <h2 className={HEADING}>NAICS</h2>
               <p className="text-[0.9375rem]">541511 | 541512 | 541611 | 541614 | 541618</p>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-x-12 gap-y-6">
+              <div>
+                <h2 className={HEADING}>UEI</h2>
+                <p className="text-[0.9375rem]">WRYJB5D4KBA7</p>
+              </div>
+              <div>
+                <h2 className={HEADING}>CAGE Code</h2>
+                <p className="text-[0.9375rem]">7ASD1</p>
+              </div>
             </div>
           </div>
 

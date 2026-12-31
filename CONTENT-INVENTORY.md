@@ -65,7 +65,7 @@ Senior-level consulting and technology services for commercial and government cl
 - SDVOSB
 - Veteran-Owned SB
 - FDOT-Certified SB
-- FL OSD Veteran CBE (pending)
+- FL OSD Veteran CBE
 -
 ## Navigation
 - Home{{→ /}}
@@ -82,6 +82,10 @@ Senior-level consulting and technology services for commercial and government cl
 - Send a Message{{→ /contact}}
 ## NAICS
 541511 | 541512 | 541611 | 541614 | 541618
+## UEI
+WRYJB5D4KBA7
+## CAGE Code
+7ASD1
 (c) 2026 xlSigma LLC. All rights reserved. Tampa, FL.
 
 ---
@@ -175,7 +179,7 @@ Large firms send senior partners to sell, then deliver with junior staff. xlSigm
 - Leadership: Lean Six Sigma Master Black Belts with Fortune 500 track record / Professional experience across PwC, Accenture, GE, Emerson, IBM, Xerox, Citi, Discover, TD Bank, and Federal Government agencies (second sentence on its own row, same list item)
 - SDVOSB
 - FDOT-Certified SB
-- FL OSD Veteran CBE (pending)
+- FL OSD Veteran CBE
 -
 ## Federal Prime Contractor?
 xlSigma is a certified SDVOSB, helping prime contractors meet participation goals while delivering senior-led execution.
