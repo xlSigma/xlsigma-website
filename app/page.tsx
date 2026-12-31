@@ -129,10 +129,10 @@ export default function HomePage() {
         <div className="bg-linear-to-b from-banner-top to-banner-bottom py-5 md:py-8">
           <div className="mx-auto w-full max-w-[1128px]">
             <Image
-              src="/xlsigma_banner_260717.jpg"
-              alt="xlSigma: AI, Automation and Enterprise Knowledge Transformation. Powered by Lean Six Sigma. Service-Disabled Veteran-Owned Small Business, SDVOSB."
-              width={1128}
-              height={191}
+              src="/xlsigma-banner-2170x360.png"
+              alt="xlSigma: AI, Automation and Enterprise Knowledge Transformation. Powered by Lean Six Sigma."
+              width={2170}
+              height={360}
               priority
               quality={90}
               sizes="(min-width: 1128px) 1128px, 100vw"

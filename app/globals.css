@@ -31,10 +31,10 @@
   --color-rule-navy:  #2B4162;
   --color-input-line:      #7A8394;
 
-  /* Banner edge colors, sampled from public/xlsigma_banner_260717.jpg.
+  /* Banner edge colors, sampled from public/xlsigma-banner-2170x360.png.
      They let the hero background continue the banner with no visible seam. */
-  --color-banner-top:    #071319;
-  --color-banner-bottom: #061018;
+  --color-banner-top:    #010D14;
+  --color-banner-bottom: #010B11;
 
   /* Type scale (display and headline sizes are fluid) */
   --text-display: clamp(2.75rem, 1.6rem + 4.6vw, 5.25rem);
