@@ -531,6 +531,21 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Added after testing: when a menu closes on scroll, keyboard focus inside it returns to its button; and the mobile menu overlays the page (`absolute top-full`) instead of pushing the content down, which had shifted the page and swallowed the scroll near the top of a page
 - Checked (emulated, production build) at 1280 px, 390x844, and 390x400: open, close, Escape, Tab, link navigation, and a scroll with the menu open, with no console errors. No copy changes
 
+### Session 30 - 2026-12-30 (home banner)
+**Goal:** Replace the home hero banner with "xlSigma banner 2170x360.png", which Andres named the canonical website banner, keeping the feathered edges.
+
+**What was done:**
+- Branch `feature/home-banner-2170` off `origin/main` (`a8390b2`)
+- New `public/xlsigma-banner-2170x360.png` (byte-identical copy). Same display width (1128 px cap) and same `.banner-mask` feathering on all four edges
+- `banner-top` and `banner-bottom` tokens resampled from the new image (#010D14, #010B11)
+- `next.config.ts`: `images.qualities` is now [75, 90]. The banner already asked for quality 90, but Next.js 16 allows only 75 by default and was silently using that
+- Alt text dropped the SDVOSB sentence because the new artwork no longer shows that line. CONTENT-INVENTORY.md and HANDOFF.md updated to match
+
+**Decisions made:**
+- The OG share image is unchanged. The old banner file, `public/xlsigma_banner_260717.jpg`, was deleted on 2026-12-30 with Andres's approval
+- Session 29 is the footer entry on `feature/footer-identifiers-cbe`
+- Visual check (emulated, production build) at 1440 px (1x and 2x) and 390 px (3x): all four edges fade with no visible seam, no horizontal overflow, no console errors
+
 ---
 
 ## Pending / Future Work
