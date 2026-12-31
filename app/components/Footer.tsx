@@ -85,7 +85,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 border-t border-(--rule) pt-5 text-sm text-(--fg-muted)">
-          (c) 2026 xlSigma LLC. All rights reserved. Tampa, FL.
+          (c) 2027 xlSigma LLC. All rights reserved. Tampa, FL.
         </div>
       </ContentContainer>
     </footer>

@@ -559,6 +559,16 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Session 29 is the footer entry on `feature/footer-identifiers-cbe`
 - Visual check (emulated, production build) at 1440 px (1x and 2x) and 390 px (3x): all four edges fade with no visible seam, no horizontal overflow, no console errors
 
+### Session 31 - 2026-12-30 (PR #74 merge, copyright year 2027)
+**Goal:** Ship the footer identifiers PR, then prepare the footer copyright year change for 2027.
+
+**What was done:**
+- PR #74 (`feature/footer-identifiers-cbe`, Session 29) squash-merged to `main` as `3f8d2b7` (2026-12-30) at the reviewed head `4bdc14a`, with Andres's approval in chat; branch deleted. Verified on all 10 public pages: the footer shows the UEI and CAGE Code, and "(pending)" no longer appears next to FL OSD Veteran CBE in the footer or on Home
+- Branch `fix/copyright-2027` off `origin/main` (`3f8d2b7`): the footer copyright year changed from 2026 to 2027 in `app/components/Footer.tsx` and CONTENT-INVENTORY.md. No other copy changes
+
+**Decisions made:**
+- The copyright PR is not merged before 2027-01-01; Andres approves that merge on or after that date
+
 ---
 
 ## Pending / Future Work
