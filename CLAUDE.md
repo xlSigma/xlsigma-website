@@ -542,7 +542,7 @@ and #3) and is live on xlsigma.com. These rules hold on `main` and on any workin
 - Alt text dropped the SDVOSB sentence because the new artwork no longer shows that line. CONTENT-INVENTORY.md and HANDOFF.md updated to match
 
 **Decisions made:**
-- The OG share image is unchanged. The old banner file stays in `public/` until Andres approves deleting it
+- The OG share image is unchanged. The old banner file, `public/xlsigma_banner_260717.jpg`, was deleted on 2026-12-30 with Andres's approval
 - Session 29 is the footer entry on `feature/footer-identifiers-cbe`
 - Visual check (emulated, production build) at 1440 px (1x and 2x) and 390 px (3x): all four edges fade with no visible seam, no horizontal overflow, no console errors
 

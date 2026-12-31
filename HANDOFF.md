@@ -176,8 +176,9 @@ It displays at up to 1128 px wide, so high-density screens get close to twice th
 fade into the hero background (see `.banner-mask` and the banner tokens). It is served at quality 90,
 which must stay in `images.qualities` in next.config.ts or Next.js falls back to 75. The artwork has no
 SDVOSB line; the SDVOSB tag appears elsewhere on the page. It is small on phones.
-public/xlsigma_banner_260717.jpg (1128x191) is the previous banner, and public/xlSigma Banner 1.png
-(1933x813) is an older alternative layout; the site uses neither.
+The previous banner, public/xlsigma_banner_260717.jpg (1128x191), was deleted on 2026-12-30 with
+Andres's approval. public/xlSigma Banner 1.png (1933x813) is an older alternative layout; the site
+does not use it.
 
 ---
 
